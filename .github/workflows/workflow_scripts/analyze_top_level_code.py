@@ -51,6 +51,15 @@ def check_top_level_code(script_path):
                         re.match(r"^\w+\s>>\s\w+$", error_description) or  # Matches simple chaining: task1 >> task2
                         re.match(r"^\w+$", error_description) or
                         re.match(r"^\w+\s>>\s\[.*\]\s>>\s\w+$", error_description)  # Matches complex chaining: task1 >> [task2, task3] >> task4
+                        or re.match(
+                            r"^[\w\s,]+=\s*create_\w+\(",
+                            error_description,
+                        )  # Task chain helpers: a, b = create_*_chain(dag)
+                        or re.match(
+                            r"^\w+\s*=\s*generate_\w+\(",
+                            error_description,
+                        )  # TaskGroup factories: tg = generate_parallel_tasks()
+                        or "_chain(" in error_description
                     ):
                         should_ignore = True
 

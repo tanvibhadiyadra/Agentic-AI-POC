@@ -19,3 +19,7 @@ env-config.json
 
 # other
 .DS_Store
+
+# Local / CI generated PR analysis artifacts
+dag_pr_analysis_comment.md
+dag_standards_comment.md

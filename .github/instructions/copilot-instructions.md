@@ -4,6 +4,8 @@ applyTo: '**'
 
 # datalake-airflow-jobs
 
+> Also available at `.github/copilot-instructions.md` (root entry point for tools that only read that path).
+
 Apache Airflow DAG repository for Invitation Homes Enterprise Data. DAGs orchestrate Snowflake datalake loads, AWS Glue jobs, dbt runs, and monitoring workflows. Deployed to AWS MWAA via GitHub Actions (S3 sync on PR merge).
 
 ## Repository layout
@@ -45,8 +47,12 @@ Apache Airflow DAG repository for Invitation Homes Enterprise Data. DAGs orchest
 - Non-sensitive config: Airflow Variables; secrets: SSM via `custom.common.ssm_client`
 - When unsure about orchestration rules, follow `Documents/Data Pipeline Orchestration and Monitoring.doc`
 
-## Related Copilot assets (when present)
+## Related Copilot assets
 
 - `.github/instructions/airflow-dags.instructions.md` — DAG-specific rules
 - `.github/skills/airflow-dag-scaffold/` — scaffold new pipelines
 - `.github/skills/airflow-dag-review/` — PR review against checklist
+- `.github/agents/` — staged workflow: `dag-planner` → `dag-implementer` → `dag-reviewer`
+- `.github/prompts/` — slash entry points (`scaffold-new-dag`, `review-dag-pr`)
+- **PR automation:** `.github/workflows/dag_standards_validation.yml` — posts **PR DAG analysis** sticky comment on each PR
+- **Local pre-PR:** `scripts/review-dag.ps1` / `scripts/review-dag.sh` — see `Documents/Copilot-Automation-Guide.md`
