@@ -1,5 +1,5 @@
 # Copilot / scaffold skill live-test DAG — safe no-op task for validator smoke tests.
-# Not wired to production schedules.
+# Not wired to production schedules. Used by PR DAG Analysis workflow (sticky comment E2E).
 
 import logging
 from datetime import timedelta

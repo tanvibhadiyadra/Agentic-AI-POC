@@ -1,0 +1,88 @@
+# PR DAG analysis: automated review output posted as a sticky PR comment.
+
+name: PR DAG Analysis
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - 'DAG/**'
+      - 'example-dag/**'
+      - 'DAG/custom/common/dag-owner-mappings.csv'
+      - '.github/skills/**'
+      - '.github/workflows/dag_standards_validation.yml'
+      - '.github/workflows/workflow_scripts/pr_dag_analysis.py'
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch base branch
+        run: |
+          git fetch --no-tags --prune --depth=1 \
+            origin +refs/heads/${{ github.event.pull_request.base.ref }}:refs/remotes/origin/${{ github.event.pull_request.base.ref }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: List changed DAG Python files
+        id: files
+        run: |
+          mapfile -t FILES < <(
+            git diff --name-only --diff-filter=ACMRT \
+              "origin/${{ github.event.pull_request.base.ref }}" HEAD \
+              | grep -E '^(DAG|example-dag)/.*\.py$' || true
+          )
+          if [ ${#FILES[@]} -eq 0 ]; then
+            echo "has_files=false" >> "$GITHUB_OUTPUT"
+            echo "dag_files=" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_files=true" >> "$GITHUB_OUTPUT"
+            echo "dag_files=${FILES[*]}" >> "$GITHUB_OUTPUT"
+            printf '%s\n' "${FILES[@]}"
+          fi
+
+      - name: Generate PR analysis comment
+        id: analysis
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          GITHUB_SHA: ${{ github.sha }}
+        run: |
+          FILES="${{ steps.files.outputs.dag_files }}"
+          set +e
+          if [ "${{ steps.files.outputs.has_files }}" = "true" ]; then
+            python .github/workflows/workflow_scripts/pr_dag_analysis.py $FILES
+          else
+            python .github/workflows/workflow_scripts/pr_dag_analysis.py
+          fi
+          EXIT=$?
+          set -e
+          if [ $EXIT -ne 0 ]; then
+            echo "failed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "failed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Post or update PR analysis comment
+        if: always() && steps.analysis.outcome != 'skipped'
+        uses: marocchino/sticky-pull-request-comment@v2
+        with:
+          header: pr-dag-analysis
+          path: dag_pr_analysis_comment.md
+
+      - name: Fail check if analysis blocked
+        if: steps.analysis.outputs.failed == 'true'
+        run: |
+          echo "::error::PR DAG analysis reported blocking failures. See the PR comment."
+          exit 1
