@@ -1,0 +1,790 @@
+Date: Thu, 14 May 2026 10:02:02 +0000 (UTC)
+Message-ID: <1078874917.297.1778752922962@a28560664b9b>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_296_1137975371.1778752922959"
+
+------=_Part_296_1137975371.1778752922959
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Data Lake Architecture and Governance Reference Guide</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Data Lake Architecture and Governance Reference Guide</h1>
+    <div class=3D"Section1">
+        <h1 local-id=3D"17e116ebc095" id=3D"DataLakeArchitectureandGovernan=
+ceReferenceGuide-Purpose">Purpose</h1>
+<h3 local-id=3D"c14d70919fb4" id=3D"DataLakeArchitectureandGovernanceRefere=
+nceGuide-Datalakearchitectureguidelinesarebuilttoservefollowingobjectives">=
+Data lake architecture guidelines are built to serve following objectives</=
+h3>
+<ol start=3D"1" local-id=3D"0e9f3ea7ebfd">
+<li local-id=3D"95c2911ac347">
+<p local-id=3D"43b28eaae3e6">Trust - Data lake enables data driven business=
+ critical decisions which impact organisation=E2=80=99s goals and health. D=
+ata lake architecture needs ensure all stakeholders have <strong>complete f=
+aith </strong>in the data assets in terms of <strong>source, definition , q=
+uality and freshness</strong></p></li>
+<li local-id=3D"79c529323269">
+<p local-id=3D"6802435ca6ed">Collaboration - Data lake enables various stak=
+eholders to generate and track insights about working of the organisation. =
+As everyone works towards the same/shared goals, stakeholders should be abl=
+e to share, reuse and collaborate on data assets to <strong>maintain consis=
+tency and use unified language and definitions</strong>.</p></li>
+<li local-id=3D"0f7ac460521a">
+<p local-id=3D"ded4143ff061">Compliance - Data lake hosts business critical=
+ data assets and hence need to be compliant with organisational or global s=
+ecurity standards to <strong>protect organisational IP and customer privacy=
+.</strong></p></li>
+<li local-id=3D"ed6d63f1fc06">
+<p local-id=3D"a1235e3a4309">Automation - Automation indicates well defined=
+ processes. Manual process hard to govern as compared to automated process.=
+ Data lake architecture should <strong>enable automated governance</strong>=
+ and compliance of all standards and conventions.</p></li>
+</ol>
+<p local-id=3D"949614be0769"></p>
+<h3 local-id=3D"5c05113866ee" id=3D"DataLakeArchitectureandGovernanceRefere=
+nceGuide-FoundationalDesignPrinciples">Foundational Design Principles</h3>
+<p local-id=3D"f5838667b850">To ensure data lake architecture and design me=
+ets its objective, the foundational design principles are categorised in fo=
+llowing sections:</p>
+<ol start=3D"1" local-id=3D"6710bec78dac">
+<li local-id=3D"29abe898b3a0">
+<p local-id=3D"557d5126abf6">Data lake landscape - Group, arrange and place=
+ data objects for discoverability</p></li>
+<li local-id=3D"f4f6c991629b">
+<p local-id=3D"fbe871ffb268">Data Product - Specify and build data models t=
+o ensure quality, consistency and reusability</p></li>
+<li local-id=3D"d4f8ad810d1a">
+<p local-id=3D"fc2bd7b9b782">Accessibility - Enable democratic use of data =
+for all stakeholder while ensuring compliance</p></li>
+<li local-id=3D"61da98863bd1">
+<p local-id=3D"2518aa869df9">Change management - Ensure agile collaboration=
+ with quality at scale</p></li>
+<li local-id=3D"9e0558515099">
+<p local-id=3D"9de42e0ebb86">Governance Automation - Track, verify, report =
+and align to standards and compliance</p></li>
+</ol>
+<p local-id=3D"8a0633aa3751"></p>
+<h1 local-id=3D"1e515d2e7b3b" id=3D"DataLakeArchitectureandGovernanceRefere=
+nceGuide-ArchitectureandAutomationReferenceGuide">Architecture and Automati=
+on Reference Guide</h1>
+<div class=3D"table-wrap">
+<table data-table-width=3D"928" data-layout=3D"center" data-local-id=3D"acd=
+ea9ea-00d4-4a06-a0d9-4b7c7552d5eb" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 140.0px;">
+<col style=3D"width: 187.0px;">
+<col style=3D"width: 226.0px;">
+<col style=3D"width: 195.0px;">
+<col style=3D"width: 173.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"73027a83b483">
+<th data-local-id=3D"46f58527c057" class=3D"confluenceTh">
+<p local-id=3D"d62f65ca28f6"><strong>Foundation</strong></p></th>
+<th data-local-id=3D"38de6b3e9608" class=3D"confluenceTh">
+<p local-id=3D"65f42a786325"><strong>Sections</strong></p></th>
+<th data-local-id=3D"1d98bb060033" class=3D"confluenceTh">
+<p local-id=3D"5ef9b6c42774"><strong>Guidelines</strong></p></th>
+<th data-local-id=3D"df4cc45ece09" class=3D"confluenceTh">
+<p local-id=3D"ad452eee8ba9"><strong>Automation tool (Github link)</strong>=
+</p></th>
+<th data-local-id=3D"02a925daca63" class=3D"confluenceTh">
+<p local-id=3D"5cdc3dd6e45d"><strong>Compliance Report</strong></p></th>
+</tr>
+<tr data-local-id=3D"a921d16eaa63">
+<td rowspan=3D"3" data-local-id=3D"cfee9a8edf21" class=3D"confluenceTd">
+<p local-id=3D"3bc12f1ed8ba">Landscape and Design</p></td>
+<td data-local-id=3D"3301d6c70b55" class=3D"confluenceTd">
+<p local-id=3D"c94063aa06dc">Blueprint</p></td>
+<td data-local-id=3D"80ce5bf3318b" class=3D"confluenceTd">
+<p local-id=3D"d4a8fe1502c5"><a href=3D"https://invitationhomes.atlassian.n=
+et/wiki/spaces/DATP/pages/4488691795/Data+Lake+Architecture+Layout" data-li=
+nked-resource-id=3D"4488691795" data-linked-resource-version=3D"3" data-lin=
+ked-resource-type=3D"page">Data Lake Architecture Layout</a></p></td>
+<td data-local-id=3D"c5d9fa44eb34" class=3D"confluenceTd">
+<p local-id=3D"6732f4578149"></p></td>
+<td data-local-id=3D"69134f25a465" class=3D"confluenceTd">
+<p local-id=3D"a26f7d35db58"></p></td>
+</tr>
+<tr data-local-id=3D"6b348ffe3fec">
+<td data-local-id=3D"a8e906cd73b9" class=3D"confluenceTd">
+<p local-id=3D"0cf7fdf0aa77">Layout and sections</p></td>
+<td data-local-id=3D"a718f76be8bc" class=3D"confluenceTd">
+<ul local-id=3D"0da32b3b0447">
+<li local-id=3D"9ba25a3308de">
+<p local-id=3D"11348d682b15"><a href=3D"https://invitationhomes.atlassian.n=
+et/wiki/spaces/DATP/pages/4488691795/Data+Lake+Architecture+Layout#ADR---Th=
+e-data-lake-blueprint-conventions-and-artefacts" data-linked-resource-id=3D=
+"4488691795" data-linked-resource-version=3D"3" data-linked-resource-type=
+=3D"page">Data Lake Architecture Layout</a></p></li>
+<li local-id=3D"4f3f8c4dd2e2">
+<p local-id=3D"f7aa148b5302"><a href=3D"https://invitationhomes.atlassian.n=
+et/wiki/spaces/DATP/pages/2720694307/Data+Layer+Standards" data-linked-reso=
+urce-id=3D"2720694307" data-linked-resource-version=3D"2" data-linked-resou=
+rce-type=3D"page">Data Layer Standards</a></p></li>
+</ul></td>
+<td data-local-id=3D"af28ccfdfcc6" class=3D"confluenceTd">
+<p local-id=3D"c2c09fc69ce1"></p></td>
+<td data-local-id=3D"e0a9170f71a0" class=3D"confluenceTd">
+<p local-id=3D"eee7846834e0"></p></td>
+</tr>
+<tr data-local-id=3D"21773d21208f">
+<td data-local-id=3D"a1c0a134fc12" class=3D"confluenceTd">
+<p local-id=3D"a96b95def758">Naming conventions</p></td>
+<td data-local-id=3D"c3d43ad6bdd0" class=3D"confluenceTd">
+<p local-id=3D"9dd5b8b7492a"><a href=3D"https://invitationhomes.atlassian.n=
+et/wiki/spaces/DATP/pages/2781446147/Snowflake+Objects+Naming+Convention" d=
+ata-linked-resource-id=3D"2781446147" data-linked-resource-version=3D"4" da=
+ta-linked-resource-type=3D"page">Snowflake Objects Naming Convention&nbsp;<=
+/a></p></td>
+<td data-local-id=3D"18231cc8fbb9" class=3D"confluenceTd">
+<p local-id=3D"55ae495faa1d"></p></td>
+<td data-local-id=3D"665420434cec" class=3D"confluenceTd">
+<p local-id=3D"ccfc06c2cf15"></p></td>
+</tr>
+<tr data-local-id=3D"337193b36f06">
+<td rowspan=3D"7" data-local-id=3D"1592737900c4" class=3D"confluenceTd">
+<p local-id=3D"870f1cfa027a">Product design</p></td>
+<td data-local-id=3D"70aa051b44b4" class=3D"confluenceTd">
+<p local-id=3D"7eb669be2103">Assets classification</p></td>
+<td data-local-id=3D"c3f040c0c5d6" class=3D"confluenceTd">
+<p local-id=3D"8491509c912b"><a href=3D"https://invitationhomes.atlassian.n=
+et/wiki/spaces/DATP/pages/4497834012/Domain+Driven+Data+Modeling#Assets-Cla=
+ssification" data-linked-resource-id=3D"4497834012" data-linked-resource-ve=
+rsion=3D"2" data-linked-resource-type=3D"page">Domain Driven Data Modeling<=
+/a></p></td>
+<td data-local-id=3D"dc5b61882fd5" class=3D"confluenceTd">
+<p local-id=3D"9ec5b60aefa7"></p></td>
+<td data-local-id=3D"b6481385920d" class=3D"confluenceTd">
+<p local-id=3D"bc4d10ffe508"></p></td>
+</tr>
+<tr data-local-id=3D"63e45ef5ceea">
+<td data-local-id=3D"6fffe91a43e8" class=3D"confluenceTd">
+<p local-id=3D"27618a58b2e3">Modeling</p></td>
+<td data-local-id=3D"2c08e4ca200c" class=3D"confluenceTd">
+<p local-id=3D"323d6edb81c6"><a href=3D"https://invitationhomes.atlassian.n=
+et/wiki/spaces/DATP/pages/2754576671/Data+Modeling+Standards" data-linked-r=
+esource-id=3D"2754576671" data-linked-resource-version=3D"4" data-linked-re=
+source-type=3D"page">Data Modeling Standards</a></p></td>
+<td data-local-id=3D"168cf7a32098" class=3D"confluenceTd">
+<p local-id=3D"13a580b23f1d"></p></td>
+<td data-local-id=3D"71cb40f84c6b" class=3D"confluenceTd">
+<p local-id=3D"58c1678a9c0e"></p></td>
+</tr>
+<tr data-local-id=3D"0c78e02638d6">
+<td data-local-id=3D"9363bd5ff377" class=3D"confluenceTd">
+<p local-id=3D"27f00e345959">Placement</p></td>
+<td data-local-id=3D"5ceb0b7fe9ed" class=3D"confluenceTd">
+<p local-id=3D"d7544848440a"></p></td>
+<td data-local-id=3D"8314eae1f6e7" class=3D"confluenceTd">
+<p local-id=3D"600b85a81560"></p></td>
+<td data-local-id=3D"96ba6c03d34e" class=3D"confluenceTd">
+<p local-id=3D"35ce77391375"></p></td>
+</tr>
+<tr data-local-id=3D"a101e63d3866">
+<td data-local-id=3D"b5f6f39ef560" class=3D"confluenceTd">
+<p local-id=3D"b8ca188de285">Quality Assurance</p></td>
+<td data-local-id=3D"13e6dc11cf59" class=3D"confluenceTd">
+<p local-id=3D"46fb05ce7733"></p></td>
+<td data-local-id=3D"f1191f82fe52" class=3D"confluenceTd">
+<p local-id=3D"7a95d9e224ba"></p></td>
+<td data-local-id=3D"8ecd68fd6c3b" class=3D"confluenceTd">
+<p local-id=3D"49cc1be353b5"></p></td>
+</tr>
+<tr data-local-id=3D"c21f7215c56b">
+<td data-local-id=3D"38e08a39c75d" class=3D"confluenceTd">
+<p local-id=3D"a203266babb8">Metadata mangement</p></td>
+<td data-local-id=3D"cb6897351f73" class=3D"confluenceTd">
+<p local-id=3D"28fc8d782cb6"></p></td>
+<td data-local-id=3D"ddbd30b15959" class=3D"confluenceTd">
+<p local-id=3D"de496e35a0be"></p></td>
+<td data-local-id=3D"9636b295859c" class=3D"confluenceTd">
+<p local-id=3D"72023bdca8fb"></p></td>
+</tr>
+<tr data-local-id=3D"68c4cbd30383">
+<td data-local-id=3D"cc6d7cfc061f" class=3D"confluenceTd">
+<p local-id=3D"9451727712b2">Tech stack</p></td>
+<td data-local-id=3D"f26b5d8c0763" class=3D"confluenceTd">
+<p local-id=3D"002bc2cd9a6c"></p></td>
+<td data-local-id=3D"f9c9663af31c" class=3D"confluenceTd">
+<p local-id=3D"3c30c913ca0e"></p></td>
+<td data-local-id=3D"70c874d0a4f7" class=3D"confluenceTd">
+<p local-id=3D"8a81eec4a9a5"></p></td>
+</tr>
+<tr data-local-id=3D"f6579a88f106">
+<td data-local-id=3D"f15beb3f04fd" class=3D"confluenceTd">
+<p local-id=3D"e8e5fde4ff1f">Ingestion and processing guidelines</p></td>
+<td data-local-id=3D"27a97b4d0b37" class=3D"confluenceTd">
+<p local-id=3D"ec910eb138dd"></p></td>
+<td data-local-id=3D"a1bfd525c3c9" class=3D"confluenceTd">
+<p local-id=3D"bb7ab351a9da"></p></td>
+<td data-local-id=3D"c0e9f41c0a96" class=3D"confluenceTd">
+<p local-id=3D"85dcffd34d7f"></p></td>
+</tr>
+<tr data-local-id=3D"562da8da38d1">
+<td rowspan=3D"3" data-local-id=3D"932be8083a68" class=3D"confluenceTd">
+<p local-id=3D"ef003bf002ba">Data Access</p></td>
+<td data-local-id=3D"3f9a933d293a" class=3D"confluenceTd">
+<p local-id=3D"93e3ba3f0ff8">Stakeholder perspective and tools</p></td>
+<td data-local-id=3D"31dab4e350dd" class=3D"confluenceTd">
+<p local-id=3D"447a3b4b3c7d"></p></td>
+<td data-local-id=3D"d97dc2223ff6" class=3D"confluenceTd">
+<p local-id=3D"6ac3a0b32850"></p></td>
+<td data-local-id=3D"fc2201ec28b1" class=3D"confluenceTd">
+<p local-id=3D"664596038ea5"></p></td>
+</tr>
+<tr data-local-id=3D"9a58917a5d4c">
+<td data-local-id=3D"04a1b3b19a89" class=3D"confluenceTd">
+<p local-id=3D"73fc1eb9a74b">Self service and discovery</p></td>
+<td data-local-id=3D"4721c9e1264f" class=3D"confluenceTd">
+<p local-id=3D"b4de71b985f2"></p></td>
+<td data-local-id=3D"93ebae008e2f" class=3D"confluenceTd">
+<p local-id=3D"23cf1e0e8f97"></p></td>
+<td data-local-id=3D"010df00f0b13" class=3D"confluenceTd">
+<p local-id=3D"43cc2aba7759"></p></td>
+</tr>
+<tr data-local-id=3D"818fbe40ebe8">
+<td data-local-id=3D"c2c53ae764a9" class=3D"confluenceTd">
+<p local-id=3D"da711d26e5c6">Data Security</p></td>
+<td data-local-id=3D"f4ee739e998f" class=3D"confluenceTd">
+<p local-id=3D"679ed1cb92ed"></p></td>
+<td data-local-id=3D"eb39badddb5e" class=3D"confluenceTd">
+<p local-id=3D"5eecf77d0f50"></p></td>
+<td data-local-id=3D"9d13bcdfc4d5" class=3D"confluenceTd">
+<p local-id=3D"783313352fca"></p></td>
+</tr>
+<tr data-local-id=3D"7f40264db3bd">
+<td rowspan=3D"4" data-local-id=3D"e7f774afe355" class=3D"confluenceTd">
+<p local-id=3D"1bf6a25dc170">Change management</p></td>
+<td data-local-id=3D"a474a1653179" class=3D"confluenceTd">
+<p local-id=3D"3533bc245d42">Service Now workflows for transactional reques=
+ts</p></td>
+<td data-local-id=3D"63357a3f12d1" class=3D"confluenceTd">
+<p local-id=3D"efe48a9cf24f"></p></td>
+<td data-local-id=3D"89f47feeda01" class=3D"confluenceTd">
+<p local-id=3D"d97fbca88597"></p></td>
+<td data-local-id=3D"1e20bf960608" class=3D"confluenceTd">
+<p local-id=3D"869563c055e3"></p></td>
+</tr>
+<tr data-local-id=3D"72a4b8c51ff1">
+<td data-local-id=3D"b4c956bcdc19" class=3D"confluenceTd">
+<p local-id=3D"102d6901feae">Agile process for data assets</p></td>
+<td data-local-id=3D"a22b0740d077" class=3D"confluenceTd">
+<p local-id=3D"d5167b8cd8d5"></p></td>
+<td data-local-id=3D"86847dba9f42" class=3D"confluenceTd">
+<p local-id=3D"8e904be2c2fb"></p></td>
+<td data-local-id=3D"7e43978ae796" class=3D"confluenceTd">
+<p local-id=3D"57de33d1cdf6"></p></td>
+</tr>
+<tr data-local-id=3D"976b5cff3c98">
+<td data-local-id=3D"8b392f4c4678" class=3D"confluenceTd">
+<p local-id=3D"65551ffa2246">Request to implementation tracing</p></td>
+<td data-local-id=3D"9b7508719601" class=3D"confluenceTd">
+<p local-id=3D"94f0de7108b2"></p></td>
+<td data-local-id=3D"c79c3b6a9e6e" class=3D"confluenceTd">
+<p local-id=3D"a1378f2613c7"></p></td>
+<td data-local-id=3D"3a6fea34bb88" class=3D"confluenceTd">
+<p local-id=3D"2cac297ad5ed"></p></td>
+</tr>
+<tr data-local-id=3D"f070675a7a21">
+<td data-local-id=3D"b0fcc90fb525" class=3D"confluenceTd">
+<p local-id=3D"c02dc0d265b8">Roles and Responsibilities</p></td>
+<td data-local-id=3D"e14306fe69f7" class=3D"confluenceTd">
+<p local-id=3D"942ffcbdd700"></p></td>
+<td data-local-id=3D"651827280a7a" class=3D"confluenceTd">
+<p local-id=3D"57c97287ebaf"></p></td>
+<td data-local-id=3D"d9ed32c6285c" class=3D"confluenceTd">
+<p local-id=3D"8e72de565a88"></p></td>
+</tr>
+<tr data-local-id=3D"f613d9b92d82">
+<td rowspan=3D"4" data-local-id=3D"8d40ec7478ea" class=3D"confluenceTd">
+<p local-id=3D"d9e93bc6374a">Governance and automation</p></td>
+<td data-local-id=3D"888eab91a3b8" class=3D"confluenceTd">
+<p local-id=3D"5290a8b692f9">Policy Mapping for data and features</p></td>
+<td data-local-id=3D"7de2645c4185" class=3D"confluenceTd">
+<p local-id=3D"d2f6d6b4eaae"></p></td>
+<td data-local-id=3D"f94978edd247" class=3D"confluenceTd">
+<p local-id=3D"ab2296f11d4b"></p></td>
+<td data-local-id=3D"8fbe0b9e84ca" class=3D"confluenceTd">
+<p local-id=3D"d341a7a305cd"></p></td>
+</tr>
+<tr data-local-id=3D"32dee5ef379a">
+<td data-local-id=3D"3089cb4168f7" class=3D"confluenceTd">
+<p local-id=3D"f6611b3f4589">Supported features and tools</p></td>
+<td data-local-id=3D"1d5af9b60235" class=3D"confluenceTd">
+<p local-id=3D"b6ecf4a33f84"></p></td>
+<td data-local-id=3D"afe376e3f9dc" class=3D"confluenceTd">
+<p local-id=3D"b1a9a2f38ad4"></p></td>
+<td data-local-id=3D"629c37249329" class=3D"confluenceTd">
+<p local-id=3D"793cc424be3f"></p></td>
+</tr>
+<tr data-local-id=3D"8b434557c65f">
+<td data-local-id=3D"c455e64d70cd" class=3D"confluenceTd">
+<p local-id=3D"49a15320acfe">Compliance requirements</p></td>
+<td data-local-id=3D"9cd0e9cbe8a6" class=3D"confluenceTd">
+<p local-id=3D"4ae4d678dbdb"></p></td>
+<td data-local-id=3D"d66cbc7d1892" class=3D"confluenceTd">
+<p local-id=3D"bdce56a97e82"></p></td>
+<td data-local-id=3D"a3131859bd4b" class=3D"confluenceTd">
+<p local-id=3D"22810cac29cd"></p></td>
+</tr>
+<tr data-local-id=3D"e5ad93689971">
+<td data-local-id=3D"59297a689034" class=3D"confluenceTd">
+<p local-id=3D"a4fa349b56ee">Production failure SLAs and runbacks</p></td>
+<td data-local-id=3D"f1f4306d4fde" class=3D"confluenceTd">
+<p local-id=3D"1f3d25182342"><a href=3D"https://invitationhomes.atlassian.n=
+et/wiki/spaces/DATP/pages/3852075028/Table+Freshness+Alert+Runbook" data-li=
+nked-resource-id=3D"3852075028" data-linked-resource-version=3D"2" data-lin=
+ked-resource-type=3D"page">Table Freshness Alert Runbook</a></p></td>
+<td data-local-id=3D"a65b6e9d9f5f" class=3D"confluenceTd">
+<p local-id=3D"d93de94a0fab"></p></td>
+<td data-local-id=3D"e99f52844581" class=3D"confluenceTd">
+<p local-id=3D"706aa7140ebd"></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"255e5f321823"></p>
+<h1 local-id=3D"fb540188c4da" id=3D"DataLakeArchitectureandGovernanceRefere=
+nceGuide-AgenticAutomationandSkillsReferenceGuide">Agentic Automation and S=
+kills Reference Guide</h1>
+<div class=3D"table-wrap">
+<table data-table-width=3D"940" data-layout=3D"center" data-local-id=3D"5f7=
+1170f-40ef-404e-9057-6a9c7e760bf1" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 150.0px;">
+<col style=3D"width: 223.0px;">
+<col style=3D"width: 330.0px;">
+<col style=3D"width: 235.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"f4055f43b779">
+<th data-local-id=3D"df126092a725" class=3D"confluenceTh">
+<p local-id=3D"aed870cbf6c9"><strong>Type</strong></p></th>
+<th data-local-id=3D"970351035c45" class=3D"confluenceTh">
+<p local-id=3D"9d036b0e5ffd"><strong>Name</strong></p></th>
+<th data-local-id=3D"d197fbd422e1" class=3D"confluenceTh">
+<p local-id=3D"73ac1fdf14e3"><strong>Responsibility</strong></p></th>
+<th data-local-id=3D"007318fb6c89" class=3D"confluenceTh">
+<p local-id=3D"7ed1c49f0cf0"><strong>GitHub </strong></p></th>
+</tr>
+<tr data-local-id=3D"815c40cbdf58">
+<td data-local-id=3D"1c87a2c1877d" class=3D"confluenceTd">
+<p local-id=3D"cd758d3fafd0">Skill</p></td>
+<td data-local-id=3D"a9fb8b294bad" class=3D"confluenceTd">
+<p local-id=3D"cb5fe465916b">Modeller</p></td>
+<td data-local-id=3D"099ade73ee33" class=3D"confluenceTd">
+<p local-id=3D"6e8c7b58b059">Given entity metadata like type, domain genera=
+te a DBT data model with correct name, structure and location</p></td>
+<td data-local-id=3D"b555a80e90c8" class=3D"confluenceTd">
+<p local-id=3D"cda75ca85247"></p></td>
+</tr>
+<tr data-local-id=3D"7ab3632dc545">
+<td data-local-id=3D"97e75fe0ad84" class=3D"confluenceTd">
+<p local-id=3D"93780a6f92cf">Skill</p></td>
+<td data-local-id=3D"b887bbdde411" class=3D"confluenceTd">
+<p local-id=3D"33ee115dc279">Model validator</p></td>
+<td data-local-id=3D"9f19badf4621" class=3D"confluenceTd">
+<p local-id=3D"1b33de4092f2">Validate data model PR in GitHub given the mod=
+el metadata</p></td>
+<td data-local-id=3D"50d0be85493a" class=3D"confluenceTd">
+<p local-id=3D"add2ad352a8d"></p></td>
+</tr>
+<tr data-local-id=3D"3ffcfcac9b9c">
+<td data-local-id=3D"0235784e08fb" class=3D"confluenceTd">
+<p local-id=3D"6d99acc93934">Skill</p></td>
+<td data-local-id=3D"73b2bd3a3427" class=3D"confluenceTd">
+<p local-id=3D"1894d5c4557e">STTMapper</p></td>
+<td data-local-id=3D"f6e2345e957e" class=3D"confluenceTd">
+<p local-id=3D"bd5760d9a3a6">Given entity metadata for RCZ and RZ source ta=
+ble generate a mapper function from source to target columns to be used by =
+DBT model</p></td>
+<td data-local-id=3D"afac79cbcf0b" class=3D"confluenceTd">
+<p local-id=3D"d16cfd3181a9"></p></td>
+</tr>
+<tr data-local-id=3D"e5a0c73b437d">
+<td data-local-id=3D"a0ff9425aeee" class=3D"confluenceTd">
+<p local-id=3D"29bc486ce4e4">Skill</p></td>
+<td data-local-id=3D"16ed162278f8" class=3D"confluenceTd">
+<p local-id=3D"328734fada40">DQF Validator</p></td>
+<td data-local-id=3D"1fc302de1baa" class=3D"confluenceTd">
+<p local-id=3D"426e633a8db6">Given per column DQF metadata generate DBT qua=
+lity function to be used by DBT model</p></td>
+<td data-local-id=3D"1d9a53a98363" class=3D"confluenceTd">
+<p local-id=3D"d8ef97dd58db"></p></td>
+</tr>
+<tr data-local-id=3D"a9ed1307d8c7">
+<td data-local-id=3D"b92b9eccd6a4" class=3D"confluenceTd">
+<p local-id=3D"e4bc0a487cec">Agent</p></td>
+<td data-local-id=3D"671413d976ac" class=3D"confluenceTd">
+<p local-id=3D"5166dfed47ba">ModelGoverner</p></td>
+<td data-local-id=3D"f01e74d38a20" class=3D"confluenceTd">
+<p local-id=3D"36ae6fa84526">Given the modeller skill, automate the model v=
+erification governance</p></td>
+<td data-local-id=3D"11d9b049dbee" class=3D"confluenceTd">
+<p local-id=3D"cfd97a4fe069"></p></td>
+</tr>
+<tr data-local-id=3D"95a888deb472">
+<td data-local-id=3D"c7f7b118e8e9" class=3D"confluenceTd">
+<p local-id=3D"d2159befaa03">Skill</p></td>
+<td data-local-id=3D"7f0a2546332f" class=3D"confluenceTd">
+<p local-id=3D"141b22e45957">Duplicate detector</p></td>
+<td data-local-id=3D"8e1bfd6b67a6" class=3D"confluenceTd">
+<p local-id=3D"a487cfad6fad">Given two models and their metadata create a d=
+uplicate score</p></td>
+<td data-local-id=3D"e139a184ce33" class=3D"confluenceTd">
+<p local-id=3D"d01f53d76828"></p></td>
+</tr>
+<tr data-local-id=3D"33954dcb4562">
+<td data-local-id=3D"9ea63a88ba6d" class=3D"confluenceTd">
+<p local-id=3D"7877115ea57d">Agent</p></td>
+<td data-local-id=3D"a6384bb14d94" class=3D"confluenceTd">
+<p local-id=3D"e764e1417e6d">DuplicateGoverner</p></td>
+<td data-local-id=3D"04a5e12eb70b" class=3D"confluenceTd">
+<p local-id=3D"18cdc8231796">Given duplicate detector skill, automate runti=
+me detection of duplicate or similar model</p></td>
+<td data-local-id=3D"8c679de6c409" class=3D"confluenceTd">
+<p local-id=3D"26158dca3858"></p></td>
+</tr>
+<tr data-local-id=3D"378f308fb52b">
+<td data-local-id=3D"95b1ea68157c" class=3D"confluenceTd">
+<p local-id=3D"73281136456b">Skill</p></td>
+<td data-local-id=3D"648655e00207" class=3D"confluenceTd">
+<p local-id=3D"222f2d5f0daa">PR validator (airflow, glue, Snowflake, dbt)</=
+p></td>
+<td data-local-id=3D"3bba44900b43" class=3D"confluenceTd">
+<p local-id=3D"d86182167380">Given the PR, tool best practices document, an=
+d architecture document, the agent should be able to review them and provid=
+e feedback, if any.</p></td>
+<td data-local-id=3D"af4ec5203b13" class=3D"confluenceTd">
+<p local-id=3D"cc420ded7cbf"></p></td>
+</tr>
+<tr data-local-id=3D"f33f33f14c6e">
+<td data-local-id=3D"b8db7b39f00e" class=3D"confluenceTd">
+<p local-id=3D"09fb2452e828">Skill</p></td>
+<td data-local-id=3D"8c2763f51988" class=3D"confluenceTd">
+<p local-id=3D"c250c9da59e8">Pipeline test cases</p></td>
+<td data-local-id=3D"7bb383e3e24b" class=3D"confluenceTd">
+<p local-id=3D"b9fc945f8156">Given the pipeline code and access to sample d=
+ata, generate dbt test cases.</p></td>
+<td data-local-id=3D"cbc922cf6bb1" class=3D"confluenceTd">
+<p local-id=3D"3af18bf80487"></p></td>
+</tr>
+<tr data-local-id=3D"bb4529833d85">
+<td data-local-id=3D"2c1eb2460123" class=3D"confluenceTd">
+<p local-id=3D"851537159f02">Agent</p></td>
+<td data-local-id=3D"36ea70067df8" class=3D"confluenceTd">
+<p local-id=3D"5d119d1bebc7">Text to SQL</p></td>
+<td data-local-id=3D"c4ab7bb05ce1" class=3D"confluenceTd">
+<p local-id=3D"7ddde40dc900">Using the provided dimensions and metrics, gen=
+erate SQL queries based on the semantic views.</p></td>
+<td data-local-id=3D"a0e5baf6a131" class=3D"confluenceTd">
+<p local-id=3D"99d5cddfef5d"></p></td>
+</tr>
+<tr data-local-id=3D"2fc212695614">
+<td data-local-id=3D"4ba7777c7c49" class=3D"confluenceTd">
+<p local-id=3D"91bf14d59d85">Skill</p></td>
+<td data-local-id=3D"307620b591dc" class=3D"confluenceTd">
+<p local-id=3D"fb6b0343f77b">Document generator</p></td>
+<td data-local-id=3D"9953e6e40cf7" class=3D"confluenceTd">
+<p local-id=3D"1cd4bc3805a2">Using the pipeline code, architecture details,=
+ and the provided document template, generate a complete pipeline documenta=
+tion with all relevant information included.</p></td>
+<td data-local-id=3D"03d87a076d28" class=3D"confluenceTd">
+<p local-id=3D"e65e0c505703"></p></td>
+</tr>
+<tr data-local-id=3D"1710ed48415d">
+<td data-local-id=3D"02bde0276b05" class=3D"confluenceTd">
+<p local-id=3D"cf1720ca62de">Agent</p></td>
+<td data-local-id=3D"a81b680585af" class=3D"confluenceTd">
+<p local-id=3D"eef652130124">Code/Pipeline Impact Analyser</p></td>
+<td data-local-id=3D"cc5f0a33e1fc" class=3D"confluenceTd">
+<p local-id=3D"a4fbe97f4887">Given a pipeline or Snowflake object name, ana=
+lyze the documentation, metadata, and code to identify and define its downs=
+tream dependencies.</p></td>
+<td data-local-id=3D"dc337fc034d2" class=3D"confluenceTd">
+<p local-id=3D"31b447d63e28"></p></td>
+</tr>
+<tr data-local-id=3D"6c88f0febb63">
+<td data-local-id=3D"6e020ca5bced" class=3D"confluenceTd">
+<p local-id=3D"42066ee5c27b">Agent</p></td>
+<td data-local-id=3D"9c76b12b7380" class=3D"confluenceTd">
+<p local-id=3D"4b65e32e6de0">Self-service Reporting</p></td>
+<td data-local-id=3D"f3251cc0b6b2" class=3D"confluenceTd">
+<p local-id=3D"99c6c2d5e5d2">An NLP based conversational chatbot that lever=
+ages semantic views as the foundation to deliver insights and perform deepe=
+r analysis of metrics.</p></td>
+<td data-local-id=3D"10f92097d0d8" class=3D"confluenceTd">
+<p local-id=3D"e9340658a706"></p></td>
+</tr>
+<tr data-local-id=3D"129541bc00b3">
+<td data-local-id=3D"8b311bb2d2b1" class=3D"confluenceTd">
+<p local-id=3D"dcc288515c59">Agent</p></td>
+<td data-local-id=3D"657f2b4c60d8" class=3D"confluenceTd">
+<p local-id=3D"4e1de7b1cb79">Pipeline log analyser</p></td>
+<td data-local-id=3D"c726caecf534" class=3D"confluenceTd">
+<p local-id=3D"829c39db5b1e">Rather than only reporting that a pipeline has=
+ failed, use an LLM to analyze the logs and pipeline code to generate preci=
+se, actionable insights.</p></td>
+<td data-local-id=3D"9b1b1e3a55ca" class=3D"confluenceTd">
+<p local-id=3D"9b6784e409db"></p></td>
+</tr>
+<tr data-local-id=3D"da2b6cacc348">
+<td data-local-id=3D"bb33839221d5" class=3D"confluenceTd">
+<p local-id=3D"bb21a7b3c62e">Agent</p></td>
+<td data-local-id=3D"17620abb43e9" class=3D"confluenceTd">
+<p local-id=3D"ff56dead2e60">Snowflake governance (access, data masking)</p=
+></td>
+<td data-local-id=3D"444e70606fca" class=3D"confluenceTd">
+<p local-id=3D"a3dae6282b0a"></p></td>
+<td data-local-id=3D"2799e8fde635" class=3D"confluenceTd">
+<p local-id=3D"345135af572c"></p></td>
+</tr>
+<tr data-local-id=3D"31d544116930">
+<td data-local-id=3D"0498373e1a3e" class=3D"confluenceTd">
+<p local-id=3D"362f16212102">Skill</p></td>
+<td data-local-id=3D"68762092870a" class=3D"confluenceTd">
+<p local-id=3D"7aa7833c8f2d">CICD</p></td>
+<td data-local-id=3D"87bc0b921375" class=3D"confluenceTd">
+<p local-id=3D"3f0ff7ccd45a"></p></td>
+<td data-local-id=3D"23ba2eef10c0" class=3D"confluenceTd">
+<p local-id=3D"8f497d1e8f06"></p></td>
+</tr>
+<tr data-local-id=3D"d5ccdeb6ac1c">
+<td data-local-id=3D"4dcbf6581c0a" class=3D"confluenceTd">
+<p local-id=3D"58aeda3404a1">Agent</p></td>
+<td data-local-id=3D"aa6f9d809a1c" class=3D"confluenceTd">
+<p local-id=3D"4da4d75846fe">data freshness</p></td>
+<td data-local-id=3D"cc327c26af7a" class=3D"confluenceTd">
+<p local-id=3D"bd250016ab08"></p></td>
+<td data-local-id=3D"bae53a2f39b5" class=3D"confluenceTd">
+<p local-id=3D"632b5670b750"></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"1737207f0dba"></p>
+    </div>
+</body>
+</html>
+------=_Part_296_1137975371.1778752922959--

@@ -1,0 +1,93 @@
+name: Deploy application
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        required: true
+        type: choice
+        description: "AWS environment"
+        options:
+          - "Dev"
+          - "QA"
+          - "Prod"
+
+  pull_request:
+    branches:
+      - main
+  push:
+    tags:
+      - qa*
+    branches:
+      - main
+  release:
+    types: [published, edited]
+    branches:
+      - main
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  dev-deploy:
+    runs-on: windows-latest
+    if: github.event_name == 'pull_request' || github.event.inputs.environment == 'Dev'
+    environment:
+      name: Dev
+    steps:
+      - name: Clone Repo
+        uses: actions/checkout@v4
+      - name: Zip Lambda Function
+        run: .github\workflows\dag_build.ps1
+        shell: powershell
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          audience: sts.amazonaws.com
+          aws-region: us-east-1
+          role-to-assume: arn:aws:iam::958500205200:role/admin/github-actions-enterprise-data-role
+      - name: Upload DAG to S3
+        run: |
+          aws s3 cp ./temp s3://datalake-jobs-code-dev-invh/ --recursive
+
+  qa-deploy:
+    runs-on: windows-latest
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/qa') || github.event.inputs.environment == 'QA'
+    environment:
+      name: QA
+    steps:
+      - name: Clone Repo
+        uses: actions/checkout@v4
+      - name: Zip Lambda Function
+        run: .github\workflows\dag_build.ps1
+        shell: powershell
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          audience: sts.amazonaws.com
+          aws-region: us-east-1
+          role-to-assume: arn:aws:iam::926951257172:role/admin/github-actions-enterprise-data-role
+      - name: Upload DAG to S3
+        run: |
+          aws s3 sync ./temp/dna-datalake-airflow s3://datalake-jobs-code-qa-invh/dna-datalake-airflow --delete
+
+  prod-deploy:
+    runs-on: windows-latest
+    if: github.event_name == 'release' || github.event.inputs.environment == 'Prod'
+    environment:
+      name: Prod
+    steps:
+      - name: Clone Repo
+        uses: actions/checkout@v4
+      - name: Zip Lambda Function
+        run: .github\workflows\dag_build.ps1
+        shell: powershell
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          audience: sts.amazonaws.com
+          aws-region: us-east-1
+          role-to-assume: arn:aws:iam::772161852393:role/admin/github-actions-enterprise-data-role
+      - name: Upload DAG to S3
+        run: |
+          aws s3 sync ./temp/dna-datalake-airflow s3://datalake-jobs-code-prod-invh/dna-datalake-airflow --delete

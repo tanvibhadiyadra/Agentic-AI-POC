@@ -1,0 +1,744 @@
+Date: Wed, 6 May 2026 20:54:25 +0000 (UTC)
+Message-ID: <1437258418.99.1778100865216@dfdf02e6b1a1>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_98_652290190.1778100865216"
+
+------=_Part_98_652290190.1778100865216
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Snowflake Objects Naming Convention=C2=A0</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Snowflake Objects Naming Convention=C2=A0</h1>
+    <div class=3D"Section1">
+        <p>This document outlines the standards for Snowflake naming conven=
+tions that we practice at IH. Naming conventions slightly varies across the=
+ data layers.&nbsp;</p>
+<p><strong>General Naming Rules</strong>&nbsp;</p>
+<ol start=3D"1">
+<li>
+<p><strong>UpperCase Letters</strong>: All object names should be in UpperC=
+ase for consistency. However, Snowflake stores names in uppercase by defaul=
+t unless enclosed in double quotes.&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>Example: PROPERTY_ID instead of property_id&nbsp;</p></li>
+</ul>
+<ol start=3D"2">
+<li>
+<p><strong>Snake Case</strong>: Except in the raw zones, where we do not al=
+ter the column names, Use underscores (_) to separate words within names.&n=
+bsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>Example: UNIT_CODE instead of unitcode.&nbsp;</p></li>
+</ul>
+<ol start=3D"3">
+<li>
+<p><strong>Consistency</strong>: Always follow the same conventions across =
+the database, environments.&nbsp;</p></li>
+</ol>
+<ol start=3D"4">
+<li>
+<p><strong>Avoid Special Characters</strong>: Use only letters, numbers, an=
+d underscores. Do not use dots, spaces, or dashes in names.&nbsp;</p></li>
+</ol>
+<ol start=3D"5">
+<li>
+<p><strong>Descriptive Names</strong>: Use descriptive names rather than sh=
+ort acronyms.&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>Example: TOTAL_NOT_RECOMMENDED_COUNT instead of tnrc.&nbsp;</p></li>
+</ul>
+<ol start=3D"6">
+<li>
+<p><strong>Reserved Words</strong>: Avoid using SQL reserved words (e.g., g=
+roup, order) as names for any object.&nbsp;</p></li>
+</ol>
+<p><strong>Note</strong>: There should not be temporary, test, or demo data=
+bases (e.g., temp_db, test_db) in the development environment. Data duplica=
+tion should only be for the environments above development (QA, UAT, PROD).=
+&nbsp;</p>
+<p>&nbsp;</p>
+<ol start=3D"2">
+<li>
+<p><strong>Database Naming</strong>&nbsp;</p></li>
+</ol>
+<p><strong>Standards</strong>:&nbsp;</p>
+<ul>
+<li>
+<p>Standard Database names are always defined indicating the environment (D=
+ev, QA, PROD) and the data layer (RZ, RCZ, TZ, CZ)&nbsp;</p></li>
+</ul>
+<p>Example: <code>DEV_RZ, DEV_RCZ, QZ_RCZ, PROD_TZ, PROD_CZ, DEV_AL, PROD_A=
+L&nbsp;</code></p>
+<ul>
+<li>
+<p>Uppercase alphanumeric characters are used separated by underscores (_) =
+to separate logical parts of the name&nbsp;</p></li>
+</ul>
+<p>Example: <code>OX_MAINSTAY_TO_IH_SHARE&nbsp;</code></p>
+<ul>
+<li>
+<p>For special datasets or external sources, clearly indicate the source.&n=
+bsp;</p></li>
+</ul>
+<p>Example: <code>OX_MAINSTAY_TO_IH_SHARE, ROOFSTOCK_TO_IH_SHARE, LISTING_F=
+INANCE_ECONOMICS&nbsp;</code></p>
+<ul>
+<li>
+<p>Maintain readability even for complex names.&nbsp;</p></li>
+</ul>
+<ol start=3D"3">
+<li>
+<p><strong>Schema Naming</strong>&nbsp;</p></li>
+</ol>
+<p><strong>Format</strong>: Use uppercase alphanumeric characters with unde=
+rscores (_) separating logical components.&nbsp;</p>
+<p><strong>Guidelines</strong>:&nbsp;</p>
+<ol start=3D"1">
+<li>
+<p>Schemas should be named after their respective domain or functional area=
+<code>&nbsp;</code><br>
+Example: AGILE, DIGITAL_EXPERIENCE, PROPERTY&nbsp;</p></li>
+</ol>
+<ol start=3D"2">
+<li>
+<p>Reserve specific schema names like INFORMATION_SCHEMA for system-related=
+ schemas.&nbsp;</p></li>
+</ol>
+<ol start=3D"3">
+<li>
+<p>For analysis and main data segregation, use suffix =E2=80=98ANALYSIS=E2=
+=80=99 for analytical datasets and suffix =E2=80=98MAIN=E2=80=99 for core d=
+atasets followed by the business domain name.<code>&nbsp;</code><br><strong=
+>Examples</strong>:&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>AGILE_REPORTING_ANALYSIS: Analytical data related to Agile reporting.&nb=
+sp;</p></li>
+</ul>
+<ul>
+<li>
+<p>DIGITAL_EXPERIENCE_MAIN: Main dataset for digital experience.&nbsp;</p><=
+/li>
+</ul>
+<p>&nbsp;</p>
+<ol start=3D"4">
+<li>
+<p><strong>Table Naming</strong>&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>Tables should be named in the singular and limited to <strong>32 charact=
+ers</strong>. Prefix with a business/module identifier (chatemeter_market_l=
+istings) to indicate relevance.&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Table names should indicate it=E2=80=99s purpose, like backup or test or=
+ temporary, &nbsp;if not an operational table&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Dimensions and fact tables should have their respective prefix.&nbsp;</p=
+></li>
+</ul>
+<p>&nbsp;</p>
+<p><em><strong>Examples:</strong>&nbsp;</em></p>
+<ul>
+<li>
+<p><strong>Temporary Table</strong>: TMP_CHATEMETER_MARKET_LISTINGS_DATA&nb=
+sp;</p></li>
+</ul>
+<ul>
+<li>
+<p><strong>Test Table</strong>: TEST_CHATEMETER_MARKET_LISTINGS_DATA&nbsp;<=
+/p></li>
+</ul>
+<ul>
+<li>
+<p>This allows Temporary and test tables to show up all together, would eas=
+e periodic audit and cleanup of such tables.&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Temporary and Test tables should ideally be dropped once it=E2=80=99s pu=
+rpose is complete and no longer needed.&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p><strong>Transient Table</strong>: Should have =E2=80=98_TRANS=E2=80=99 s=
+uffix Example: EDW_VALIDATION_YARDI_SF_TRANS&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p><strong>Backup Table</strong>: CHATEMETER_MARKET_LISTINGS_DATA_BKP_YYYYM=
+MDD&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p><strong>Operational Table</strong>: CHATEMETER_MARKET_LISTINGS_ACCOUNT_P=
+ERIOD&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p><strong>Dimensions and Facts</strong>: DIM_USER, DIM_UTILITY_TYPE, FACT_=
+DEPOSIT, FACT_AGILE_METRIC&nbsp;</p></li>
+</ul>
+<ol start=3D"5">
+<li>
+<p><strong>Column Naming:</strong>&nbsp;</p></li>
+</ol>
+<p>Columns should use descriptive names with minimal length, separated by u=
+nderscores.&nbsp;</p>
+<ul>
+<li>
+<p><strong>Primary Keys</strong>: Use ID or CODE or {table_name}_ID. Exampl=
+e: PROPERTY_ID, MARKET_ID, UNIT_CODE, PLS_PROPERTY_ID&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Surrogate Keys: Surrogate keys shall be named with a suffix =E2=80=98_SK=
+EY=E2=80=99 to identify and distinguish from other source columns and natur=
+al keys.</p></li>
+</ul>
+<ul>
+<li>
+<p>Measures: Measures should have definitive names. Example: TOTAL_AMOUNT, =
+TOTAL_DEPOSIT_PAID, BATHROOM_COUNT&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Boolean Columns: / Flag columns : Prefix with =E2=80=98IS_=E2=80=99 (e.g=
+., IS_ACTIVE, IS_DELETED, IS_SUCCESS).&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Date Columns: Use descriptive names such as START_DATE, END_DATE, CREATE=
+D_DATE&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Timestamp:&nbsp;Use _TIMESTAMP suffix, example: PAYMENT_FAILED_TIMESTAMP=
+&nbsp;</p></li>
+<li>
+<p>ETL Fields: ETL details that are attached while data ingestion in any ta=
+ble across RZ, RCZ, TZ, CZ should be named : ETL_INSERTED_TIMESTAMP, ETL_UP=
+DATED_TIMESTAMP, BATCH_ID&nbsp;</p></li>
+</ul>
+<ol start=3D"7">
+<li>
+<p><strong>View Naming</strong>&nbsp;:</p></li>
+</ol>
+<ul>
+<li>
+<p>Keep view names the same as table names where the content or purpose is =
+identical.&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>No prefixes or suffixes indicating their type&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Ensure views have descriptive and meaningful names&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>This is applicable for materialized views as well. &nbsp;</p></li>
+</ul>
+<p><em><strong>Examples:</strong>&nbsp;</em></p>
+<ul>
+<li>
+<p>CUSTOMER_ORDERS&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>MONTHLY_SALES_AGGREGATION&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>PROPERTY_LISTINGS_ACTIVE&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>HOURLY_WEATHER_DATA&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>FINANCIAL_SUMMARY&nbsp;</p></li>
+</ul>
+<ol start=3D"8">
+<li>
+<p><strong>Stored Procedures &amp; Functions</strong>&nbsp;</p></li>
+</ol>
+<p>Stored procedures should be prefixed with sp_, and functions with udf_.&=
+nbsp;</p>
+<ul>
+<li>
+<p><strong>Stored Procedures</strong>: sp_{table_name}_{action} (e.g., sp_c=
+hatemeter_market_listings_insert, sp_chatemeter_market_listings_delete).&nb=
+sp;</p></li>
+</ul>
+<ul>
+<li>
+<p><strong>Functions</strong>: Prefix with udf_ to describe the function's =
+purpose (e.g., udf_calculate_tax).&nbsp;</p></li>
+</ul>
+<h3 id=3D"SnowflakeObjectsNamingConvention-9.WarehouseNames:">&nbsp;9.Wareh=
+ouse Names: &nbsp;</h3>
+<ul>
+<li>
+<p>Warehouse names should follow the format: {SVC_}[DOMAIN]_[SIZE]_WAREHOUS=
+E&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Service Warehouses should have =E2=80=98SVC_=E2=80=99 Prefix. Example: S=
+VC_ETL_XS_WAREHOUSE&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>PROD warehouse should have it mentioned in the name. Example: SVC_PROD_E=
+TL_XS_WAREHOUSE&nbsp;</p></li>
+<li>
+<p>Dev and QA environment use same warehouse, and, hence, need not be menti=
+oned in the warehouse name.</p></li>
+</ul>
+<p>Current warehouse list can be referred here: <a class=3D"external-link" =
+href=3D"https://invh.sharepoint.com/:x:/r/sites/DataAnalytics/Shared%20Docu=
+ments/Teams/Data%20Core%20Services%20(DCS)/Warehouse%20List%20%26%20Query%2=
+0Timeouts.xlsx?d=3Dw6193b8f7d5bf4ca083dff253b1ab1d26&amp;csf=3D1&amp;web=3D=
+1&amp;e=3DRv4BYP" rel=3D"nofollow"><u>Warehouse List &amp; Query Timeouts</=
+u></a>&nbsp;</p>
+<p>Dynamic Tables (Applies only for AL zones): Dynamic tables in AL Dev and=
+ PROD zones should have a prefix =E2=80=98DYN_=E2=80=99, / =E2=80=98DT_=E2=
+=80=99&nbsp;</p>
+<h3 id=3D"SnowflakeObjectsNamingConvention-10.Tasks/Policynames:">10. Tasks=
+ / Policy&nbsp; names: &nbsp;</h3>
+<ul>
+<li>
+<p>Snowflake Tasks should be named after it=E2=80=99s purpose and have a su=
+ffix =E2=80=98_TASK=E2=80=99 &nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Policy name has to be clear what dataset or operation is it created for.=
+&nbsp;</p></li>
+</ul>
+<p>Example: &nbsp;</p>
+<ul>
+<li>
+<p>SYNC_DATA_TO_S3_TASK , GEOTAB_MONITOR_TASK&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>JSON_PLAID_MASK_POLICY, EDW SALARY_MASK _POLICY&nbsp;</p></li>
+</ul>
+<p>&nbsp;</p>
+<p>Below is a consolidated table for Naming Conventions across data layers =
+as per Snowflake Standardization:&nbsp;</p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"57=
+2bef5e-5403-4c5d-9e05-a313ada59f5b" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 340.0px;">
+<col style=3D"width: 340.0px;">
+</colgroup>
+<tbody>
+<tr>
+<td data-highlight-colour=3D"transparent" colspan=3D"2" class=3D"confluence=
+Td">
+<p><strong>SNOWFLAKE NAMING CONVENTIONS</strong>&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<ol start=3D"1">
+<li>
+<p><strong>RZ</strong>&nbsp;</p></li>
+</ol></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<ul>
+<li>
+<p>Schema Name =E2=80=93 should be close to source name (CHATMETER, PLS, ML=
+S)&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Table Name =E2=80=93 should be close to source data set name or relevant=
+ the API endpoint<code>&nbsp;</code><br>
+Example: PLS.<code>PROPERTY_IDS, LEARNUPON.ENROLLMENTS, GOOGLE_ANALYTICS.EV=
+ENTS&nbsp;</code></p></li>
+</ul>
+<ul>
+<li>
+<p>Column Name - should be same as source fields&nbsp;</p></li>
+</ul>
+<p>Example: <code>SMS_ASSIST.CLIENT_LABEL/LABELID, ZILLOW.LISTINGS/ LISTING=
+ID&nbsp;</code></p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<ol start=3D"2">
+<li>
+<p><strong>RCZ</strong>&nbsp;</p></li>
+</ol>
+<p>&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<ul>
+<li>
+<p>Schema Name - should be same as RZ&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Table Name - should be same as RZ&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Column Name - should be unaltered, should be same as RZ&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Select only required columns&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Column names should be unaltered&nbsp;&nbsp;</p></li>
+</ul></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<ol start=3D"3">
+<li>
+<p><strong>TZ</strong>&nbsp;</p></li>
+</ol>
+<p>&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<ul>
+<li>
+<p>Schema Name -&nbsp;&nbsp;</p></li>
+</ul>
+<ol start=3D"1">
+<li>
+<p>should be generic&nbsp;&nbsp;</p></li>
+</ol>
+<ol start=3D"2">
+<li>
+<p>based on functional domain&nbsp;</p></li>
+</ol>
+<ol start=3D"3">
+<li>
+<p>Should facilitate similar datasets to be clubbed together&nbsp;</p></li>
+</ol>
+<p>Example: RCZ.<code>MARKERR, RCZ.PLS -&gt; TZ/PROPERTY&nbsp;&nbsp;&nbsp;&=
+nbsp;</code></p>
+<ul>
+<li>
+<p>Table name =E2=80=93 should be generic, relevant to purpose the dataset =
+is serving&nbsp;</p></li>
+</ul>
+<p>Example:&nbsp;&nbsp;</p>
+<ol start=3D"1">
+<li>
+<p>RCZ.PLS.PROPERTY_PHOTOS, RCZ.MARKERR.PROPERTY_IMAGES -&gt;&nbsp; TZ.PROP=
+ERTY.IMAGES&nbsp;</p></li>
+</ol>
+<ol start=3D"2">
+<li>
+<p>RCZ.ZILLOW.LISTINGS_CLEAN, RCZ.APARTMENTSDOTCOM.LISTINGS_METRICS_CLEAN -=
+&gt; TZ.SYNDICATION.LISTINGS_METRICS&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>Column Name:&nbsp;</p></li>
+</ul>
+<ol start=3D"1">
+<li>
+<p>Should use an underscore =E2=80=9C_=E2=80=9D as word separator&nbsp;</p>=
+</li>
+</ol>
+<ol start=3D"2">
+<li>
+<p>According to the data model&nbsp;</p></li>
+</ol>
+<p>Example: <code>CREDIT_START_DATE, PROPERTY_CITY&nbsp;</code></p>
+<p><code>&nbsp;</code></p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<ol start=3D"4">
+<li>
+<p><strong>CZ&nbsp;</strong>&nbsp;</p></li>
+</ol></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<ul>
+<li>
+<p>Schema - Business Name&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Table =E2=80=93 Business Name / KPI / Report specific name&nbsp;</p></li=
+>
+</ul>
+<ul>
+<li>
+<p>Select only Required columns&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>UPPER CASE, =E2=80=9C_=E2=80=9D word separator&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>No Prefix&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>No View Prefix&nbsp;&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Schema Name should not be used as Predix&nbsp;</p></li>
+</ul>
+<ul>
+<li>
+<p>Singular&nbsp;</p></li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+    </div>
+</body>
+</html>
+------=_Part_98_652290190.1778100865216--

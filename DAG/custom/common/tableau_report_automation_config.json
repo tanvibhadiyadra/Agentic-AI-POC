@@ -1,0 +1,52 @@
+{
+  "data": [{
+    "item": 1,
+    "automation": "broker scorecard",
+    "config": {
+      "workflow_settings": [
+        {
+          "name": "weekly_flow",
+          "cron": "0 9 * * 1",
+          "project_name": "1. Investments",
+          "workbook_name": "Broker Scorecard Public",
+          "workbook_id": "4d3993fd-9976-4484-80f9-53b6743818a1",
+          "view_name": "Score By Market",
+          "view_id": "08c20bb4-4ecf-494a-9f85-e3bf8bbc50b2",
+          "filters": ["Market", "Broker"],
+          "revision_control": {
+            "current_revision_number": 13
+          },
+          "email": {
+            "subject": "Weekly Broker Scorecard",
+            "body": "<html><body><p>Hello,</p><p>Please see the attached for your current Broker Scorecard by Market. Please reach out to your Dispositions Manager if you have any questions.</p><p>Thanks.</p></body></html>"
+          },
+          "file_path": {
+            "distribution_excel_path": "Dispositions/Broker%20Scorecard/Tableau%20Periodic%20Email%20List/broker_scorecard_distribution(ScoreByMarket).xlsx",
+            "tableau_output_path": "s3://datalake-data-and-analytics-{env}-invh/tableau_report_distribution/broker_scorecard/tableau_exports/"
+          }
+        },
+        {
+          "name": "monthly_flow",
+          "cron": "0 9 1-7 * 1",
+          "project_name": "1. Investments",
+          "workbook_name": "Broker Scorecard Public",
+          "workbook_id": "4d3993fd-9976-4484-80f9-53b6743818a1",
+          "view_name": "Market Performance",
+          "view_id": "849e90ad-b25a-43b6-9a34-4044034cd872",
+          "filters": ["MARKET", "BROKER"],
+          "revision_control": {
+            "current_revision_number": 13
+          },
+          "email": {
+            "subject": "Monthly Broker Scorecard | {filters}",
+            "body": "<html><body><p>Hello,</p><p>Please see the attached showing the month-end scores by Broker & Market, your estimated listing allocation for the next month. Please reach out to your Dispositions Manager if you have any questions.</p><p>Thanks.</p></body></html>"
+          },
+          "file_path": {
+            "distribution_excel_path": "Dispositions/Broker%20Scorecard/Tableau%20Periodic%20Email%20List/broker_scorecard_distribution(MarketPerformance).xlsx",
+            "tableau_output_path": "s3://datalake-data-and-analytics-{env}-invh/tableau_report_distribution/broker_scorecard/tableau_exports/"
+          }
+        }
+      ]
+    }
+  }]
+}

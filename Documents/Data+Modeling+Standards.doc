@@ -1,0 +1,420 @@
+Date: Wed, 6 May 2026 20:54:15 +0000 (UTC)
+Message-ID: <1171477541.43.1778100855678@91af62badf47>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_42_1443408794.1778100855677"
+
+------=_Part_42_1443408794.1778100855677
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Data Modeling Standards</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Data Modeling Standards</h1>
+    <div class=3D"Section1">
+        <h3 id=3D"DataModelingStandards-Purpose:"><strong>Purpose </strong>=
+:</h3>
+<p>This document outlines the IH standards on Data Modeling. It is intended=
+ to ensure design, implement, and maintain a scalable, and efficient data a=
+rchitecture.&nbsp;&nbsp;</p>
+<p>Data ingestion process kicks off with planning and architecture phase wh=
+ich is crucial as <strong>pipeline design and architecture, data model and =
+technicalities</strong> of the initiative are defined. &nbsp;</p>
+<ul>
+<li>
+<p>Data Modeling typically focuses on designing data architecture and docum=
+enting details of the end to end data flow.&nbsp;</p></li>
+<li>
+<p>The core purpose of data model document is to define how the ingested so=
+urce data is stored, cleansed and transformed according to business logics =
+and fits within its respective functional and business domains&nbsp;and fin=
+ally how it gets curated and exposed to business in the CZ layer.&nbsp;</p>=
+</li>
+<li>
+<p>Key factors like data patterns, formats, consistency, continuity and com=
+pleteness of data are assessed.&nbsp;</p></li>
+<li>
+<p>Data model illustrates source data sets, columns, optimal data types, st=
+andard naming conventions of schema, tables, columns and relationships betw=
+een the entities&nbsp;</p></li>
+</ul>
+<h3 id=3D"DataModelingStandards-Pre-requisites:"><strong>Pre-requisites:&nb=
+sp;</strong>&nbsp;</h3>
+<p>Before starting the modeling, ensure that all these pre-required documen=
+ts are accurate.&nbsp;</p>
+<ul>
+<li>
+<p><u>PRD (Product Requirement Document)</u>:&nbsp;</p></li>
+<li>
+<p>This document outlines the detailed requirements, high level business lo=
+gics, expected outcome of data, KPIs and reporting goals.&nbsp;&nbsp;</p></=
+li>
+<li>
+<p>Any sample expected report, if available, should also be shared with Dat=
+a modeler to better understand and design the curated layer.&nbsp;</p></li>
+<li>
+<p><u>STTM (Source to Target Mapping for Raw zones)</u>:<code>&nbsp;</code>=
+<br>
+The STTM maps the source data attributes up to the raw cleaned data zone. A=
+t the same time, we review and finalize the table names in the raw zones an=
+d make sure they are aligned to our standardization.&nbsp;</p></li>
+<li>
+<p><u>Sample Data Profiling:</u><code>&nbsp;</code><br>
+Sample data is documented and profiled, reflecting the data formats, patter=
+ns, NULL %, total and unique records count, datatypes, general values, etc.=
+ The Data Profiling Document is created in parallel by the Data Engineering=
+ (DE) team.&nbsp;</p></li>
+</ul>
+<h2 id=3D"DataModelingStandards-DatamodelingStandards:">Data modeling Stand=
+ards:&nbsp;</h2>
+<ol start=3D"1">
+<li>
+<p>Natural keys should be used as unique ID by default&nbsp;</p></li>
+<li>
+<p>Surrogate keys can be generated if natural key isn=E2=80=99t available o=
+r doesn=E2=80=99t support uniqueness&nbsp;</p></li>
+<li>
+<p>Dimension table should be designed as a SCD Type 1 by default, preferabl=
+y, unless business requires to track historical changes&nbsp;</p></li>
+<li>
+<p>Map relationships between fact and dimension tables by using primary key=
+s in dimension tables and foreign keys in fact tables.&nbsp;</p></li>
+<li>
+<p>Primary and foreign key constraints should be defined in the table DDL&n=
+bsp;</p></li>
+<li>
+<p>Define the cardinality (one-to-one, one-to-many) and participation for e=
+ach relationship. &nbsp;</p></li>
+<li>
+<p>Batch and ETL Audit columns must be implemented on every table, with def=
+ined naming convention:&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>BATCH_ID&nbsp;</p></li>
+<li>
+<p>ETL_INSERTED_TIMESTAMP&nbsp;</p></li>
+<li>
+<p>ETL_UPDATED_TIMESTAMP&nbsp;</p></li>
+</ul>
+<ol start=3D"8">
+<li>
+<p>Data layer lineage should be followed.&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>Data should be moved across RZ, RCZ, TZ, CZ&nbsp;following it=E2=80=99s =
+respective standards documented here: <a href=3D"https://invitationhomes.at=
+lassian.net/wiki/spaces/DATP/pages/2720694307/Data+Layer+Standards" data-li=
+nked-resource-id=3D"2720694307" data-linked-resource-version=3D"2" data-lin=
+ked-resource-type=3D"page">Data Layer Standards</a></p></li>
+<li>
+<p><strong><u>TZ Design: &nbsp;</u></strong></p></li>
+</ul>
+<ol start=3D"1">
+<li>
+<p>TZ should be designed to consolidate data from similar datasets together=
+ under same functional domain/schema&nbsp;</p></li>
+<li>
+<p>No aggregations should be done at TZ layer&nbsp;</p></li>
+<li>
+<p>KPI calculations shall not be implemented at TZ, aim to keep the data sc=
+alable&nbsp;</p></li>
+<li>
+<p>There is an exception to this standard design for EDW which has aggregat=
+ed datasets =E2=80=93 is more of a direct consumption from TZ layer itself.=
+&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p><strong><u>CZ design: &nbsp;</u></strong></p></li>
+</ul>
+<ol start=3D"1">
+<li>
+<p>CZ should have business specific schemas and tables. Based on the report=
+ing requirements, it may emerge into Main and/or Analysis schemas, tables w=
+hich would serve tailored, business ready data.&nbsp;</p></li>
+<li>
+<p>CZ model should be designed to cater not just the current requirements, =
+but also possible future scope / requirements&nbsp;</p></li>
+<li>
+<p>KPI calculations shall be implemented at CZ layer&nbsp;</p></li>
+<li>
+<p>CZ main should have only tables that are aggregated, but broad enough to=
+ cater 1 or more reports of similar datasets&nbsp;</p></li>
+<li>
+<p>CZ Analysis should contain views catering report specific datasets, KPIs=
+, business metrics&nbsp;</p></li>
+<li>
+<p>If no data stitching is required, table wouldn=E2=80=99t be needed in CZ=
+ main, in such case, views can be created referencing TZ objects =E2=80=93 =
+bypassing CZ main.&nbsp;</p></li>
+<li>
+<p>This too has to be in exception cases, when we can=E2=80=99t scope any t=
+able need and can=E2=80=99t see any near future requirement from the busine=
+ss too.&nbsp;</p></li>
+</ol>
+<p>Example: &nbsp;</p>
+<ul>
+<li>
+<p>Syndication data from different sources, under different RCZ schemas =E2=
+=80=93 Zillow, <a class=3D"external-link" data-card-appearance=3D"inline" h=
+ref=3D"http://Apartments.com" rel=3D"nofollow">http://Apartments.com</a> ar=
+e consolidated in TZ under =E2=80=98Syndication=E2=80=99 schema&nbsp;</p></=
+li>
+<li>
+<p>This data further gets aggregated in CZ under&nbsp;business domain =E2=
+=80=98MARKETING_MAIN=E2=80=99 and =E2=80=98MARKETING_ANALYSIS=E2=80=99 to r=
+eflect the current listings on market and&nbsp;KPIs on leads per property.&=
+nbsp;</p></li>
+</ul>
+<ol start=3D"9">
+<li>
+<p>Naming Convention: The schema, tables and columns will be named as per t=
+he IH Standardized naming conventions, enabling consistency across layers, =
+tables and different datasets, this has to be strictly implemented when cre=
+ating the Snowflake objects later in development phase.<code>&nbsp;</code><=
+br>
+Snowflake naming convention document: <a class=3D"external-link" href=3D"ht=
+tps://invh.sharepoint.com/:w:/s/DataAnalytics/EUjJQx1rofdEuH1HhB0OKmoBJzH9w=
+NXOlyt7HUClhUYreA?e=3DdK9G7f" rel=3D"nofollow"><u>Snowflake Object Naming C=
+onvention.docx</u></a>&nbsp;</p></li>
+<li>
+<p>Quality Checks and Transformations:&nbsp;</p></li>
+</ol>
+<p>Quality checks to filter the erroneous data, anomalies during RCZ and TZ=
+ data movement should be aligned with the expected data outcome and busines=
+s logics. <code>&nbsp;</code><br>
+DQF config is developed as per the data quality checks and stored here : <a=
+ class=3D"external-link" data-card-appearance=3D"inline" href=3D"https://gi=
+thub.com/invitation-homes/data-quality-framework/tree/main/main/config" rel=
+=3D"nofollow">https://github.com/invitation-homes/data-quality-framework/tr=
+ee/main/main/config</a> <code>&nbsp;</code><br>
+DXF config is developed as per the business rules and required transformati=
+ons and stored here : <a class=3D"external-link" data-card-appearance=3D"in=
+line" href=3D"https://github.com/invitation-homes/data-transform-framework/=
+tree/main/main/config/dtf" rel=3D"nofollow">https://github.com/invitation-h=
+omes/data-transform-framework/tree/main/main/config/dtf</a> &nbsp;</p>
+<p>&nbsp;</p>
+    </div>
+</body>
+</html>
+------=_Part_42_1443408794.1778100855677--

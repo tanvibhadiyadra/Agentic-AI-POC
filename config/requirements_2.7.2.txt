@@ -1,0 +1,19 @@
+--constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.7.2/constraints-3.11.txt"
+apache-airflow-providers-amazon
+apache-airflow[package-extra]>=2.0.2
+apache-airflow-providers-mysql==5.3.1
+snowflake-connector-python>=2.4.1
+datadog-api-client==2.0.0
+snowflake-sqlalchemy>=1.1.0
+paramiko>=3.3.1
+simple-salesforce
+pandas
+pymssql
+datacompy
+PyGithub
+jira
+watchtower>=0.7.3
+openpyxl
+msgraph-sdk==1.1.0
+microsoft-kiota-http==1.3.3
+msgraph_core==1.1.3

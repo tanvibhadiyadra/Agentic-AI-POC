@@ -1,0 +1,1463 @@
+Date: Thu, 14 May 2026 10:11:26 +0000 (UTC)
+Message-ID: <859218667.23.1778753486829@4475631eb169>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_22_1024943017.1778753486828"
+
+------=_Part_22_1024943017.1778753486828
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Claude Code Practical Guide</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Claude Code Practical Guide</h1>
+    <div class=3D"Section1">
+        <p local-id=3D"a2db0348c84b"><strong>Slash Commands, Custom Skills,=
+ and Multi-Agent Workflows</strong></p>
+<p local-id=3D"599a8af22a34">Prepared for Team Onboarding | March 2026</p>
+<hr local-id=3D"6e25d869-e0b2-4f42-8a53-1b1645f3900e">
+<h2 local-id=3D"90e882199fa4" id=3D"ClaudeCodePracticalGuide-GettingOriente=
+d">Getting Oriented</h2>
+<p local-id=3D"13d94b2c72d3">Claude Code is a terminal-based AI coding agen=
+t from Anthropic. Unlike IDE-embedded copilots that offer inline autocomple=
+te, Claude Code operates as an interactive session in your terminal. You de=
+scribe what you want in plain language, and it reads your files, proposes e=
+dits as diffs, runs shell commands, and manages git operations with your ap=
+proval at each step.</p>
+<p local-id=3D"7dea5c479b3b">Every interaction happens through a conversati=
+onal prompt. You type a message or a slash command, hit Enter, and Claude r=
+esponds. Slash commands (anything starting with <code>/</code>) are how you=
+ control the session itself: managing context, switching models, reviewing =
+code, and more.</p>
+<hr local-id=3D"45128c4c-d7ef-4149-86c8-5625882b6732">
+<h2 local-id=3D"035c07e908a7" id=3D"ClaudeCodePracticalGuide-Built-InSlashC=
+ommands">Built-In Slash Commands</h2>
+<p local-id=3D"ce0d900ffccd">Built-in commands are hardcoded into the Claud=
+e Code CLI. They handle session management, context control, configuration,=
+ and diagnostics. Type <code>/</code> at the start of your input to see all=
+ available commands, and type any letters after <code>/</code> to filter th=
+e list.</p>
+<h3 local-id=3D"b7f81d03f391" id=3D"ClaudeCodePracticalGuide-Session&amp;Co=
+ntextManagement">Session &amp; Context Management</h3>
+<p local-id=3D"7b65ba732f3d">These are the commands you will use most often=
+. Managing your context window is the single biggest factor in getting cons=
+istent, high-quality output from Claude Code.</p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"d2=
+58de33-1753-419b-b8c1-047cc5befd58" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"dcc82227-95a8-4cbd-a251-f7b5d2593a79">
+<th data-local-id=3D"de1e50cd-f7ea-408b-a73e-578340c5c01b" class=3D"conflue=
+nceTh">
+<p local-id=3D"ed2063a914fe">Command</p></th>
+<th data-local-id=3D"13ea0def-e199-4bda-9b56-73a5c683aebe" class=3D"conflue=
+nceTh">
+<p local-id=3D"ee6515c9e949">What It Does</p></th>
+</tr>
+<tr data-local-id=3D"0cf9dd18-5728-4931-b7cf-99dfb448c6a7">
+<td data-local-id=3D"3a10004b-b948-46cf-9230-a5babf1bfb1b" class=3D"conflue=
+nceTd">
+<p local-id=3D"d18aa010f163"><code>/init</code></p></td>
+<td data-local-id=3D"646eef1d-7bbc-424a-81a8-52a98ef2dee0" class=3D"conflue=
+nceTd">
+<p local-id=3D"3d1a66106055"><span class=3D"inline-comment-marker" data-ref=
+=3D"b31d25ae-2abf-4e19-a360-9b3d3a530a39">Scans your project and creates a =
+</span><code><span class=3D"inline-comment-marker" data-ref=3D"b31d25ae-2ab=
+f-4e19-a360-9b3d3a530a39">CLAUDE.md</span></code><span class=3D"inline-comm=
+ent-marker" data-ref=3D"b31d25ae-2abf-4e19-a360-9b3d3a530a39"> file that ac=
+ts as persistent project memory. Run this first in every new project.</span=
+></p></td>
+</tr>
+<tr data-local-id=3D"fcae9137-2d22-4659-bea8-00c0a9838a5d">
+<td data-local-id=3D"cfc49888-97ec-43f8-a59c-e646a5a184d4" class=3D"conflue=
+nceTd">
+<p local-id=3D"7d89d1ae7314"><code>/clear</code></p></td>
+<td data-local-id=3D"d54006f0-2d97-4fa0-bc96-9460551efe83" class=3D"conflue=
+nceTd">
+<p local-id=3D"917d900503e8">Wipes all conversation history. File edits alr=
+eady made are preserved. Use between unrelated tasks so old context doesn't=
+ interfere.</p></td>
+</tr>
+<tr data-local-id=3D"c407a9d5-404b-400d-8f7a-27b8616ccd44">
+<td data-local-id=3D"9f57a92d-8ecf-4b12-aa40-21b38077efe5" class=3D"conflue=
+nceTd">
+<p local-id=3D"18ba1cb56098"><code>/compact</code></p></td>
+<td data-local-id=3D"9e8b72eb-a92c-44ab-b2ff-345e25b5d533" class=3D"conflue=
+nceTd">
+<p local-id=3D"494582315cd7">Compresses conversation into a summary, keepin=
+g the important bits while freeing token budget. Add optional focus: <code>=
+/compact focus on the auth changes</code></p></td>
+</tr>
+<tr data-local-id=3D"5e8b630b-a146-496e-b1c8-625076c36de9">
+<td data-local-id=3D"35505c67-1163-471b-a7bb-612e59e2b5ec" class=3D"conflue=
+nceTd">
+<p local-id=3D"340b8826e39e"><code>/context</code></p></td>
+<td data-local-id=3D"23a2e47c-5947-497a-a227-78f6294fee87" class=3D"conflue=
+nceTd">
+<p local-id=3D"c95faa159f1f">Shows how much of your context window is used.=
+ Helps you know when to <code>/compact</code> or <code>/clear</code>.</p></=
+td>
+</tr>
+<tr data-local-id=3D"a3776048-2a16-4f68-aabf-eb2ccae9d041">
+<td data-local-id=3D"f5eaf2b6-0e85-49c6-b042-191e3b0f4efe" class=3D"conflue=
+nceTd">
+<p local-id=3D"459dca1fe56e"><code>/memory</code></p></td>
+<td data-local-id=3D"09e0b0bf-6bce-4f3a-8279-1b044fab663e" class=3D"conflue=
+nceTd">
+<p local-id=3D"a773f46445f5">Opens the <code>CLAUDE.md</code> file for edit=
+ing so you can update project-level instructions.</p></td>
+</tr>
+<tr data-local-id=3D"1962b129-3e18-47f5-9b8e-7834c5bd248a">
+<td data-local-id=3D"b96d189d-4084-4736-8b5b-2d844f3ee270" class=3D"conflue=
+nceTd">
+<p local-id=3D"5fe4e1d138e5"><code>/cost</code></p></td>
+<td data-local-id=3D"e3cf0ab2-ce00-47db-9655-62a0e433d5f0" class=3D"conflue=
+nceTd">
+<p local-id=3D"faaf5f16d60c">Displays token usage statistics for the curren=
+t session.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<blockquote local-id=3D"34d53a89-aeb0-441b-9dd1-4b5f8c56ea61">
+<p local-id=3D"d44ed59a2548"><strong>Tip:</strong> Use <code>/clear</code> =
+between unrelated tasks. Use <code>/compact</code> when you are deep in a l=
+ong task and want to preserve context but free up space. Run <code>/compact=
+</code> proactively before Claude auto-compacts, which can lose important d=
+etails.</p>
+</blockquote>
+<p local-id=3D"e3039d60ec35">/init prompt used for minimal claude.md files<=
+/p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">Anal=
+yze this repo's codebase and then rewrite (or create) the CLAUDE.md file fo=
+llowing the best practices below. Read every existing CLAUDE.md file first,=
+ then explore the repo structure, build system, test framework, code patter=
+ns, and conventions before writing.
+
+### CLAUDE.md Best Practices to Follow
+
+**1. Keep it short and scannable.**
+CLAUDE.md is loaded into context every single session. Every line costs tok=
+ens. For each line, ask: "Would removing this cause Claude to make mistakes=
+?" If not, cut it. An over-specified CLAUDE.md causes Claude to ignore impo=
+rtant rules buried in the noise.
+
+**2. Be specific, not vague.**
+Specific rules ("Use pnpm, not npm") get ~89% compliance. Vague instruction=
+s ("write clean code") get ~35%. Write concrete, actionable directives.
+
+**3. Only include what Claude can't figure out on its own.**
+
+=E2=9C=85 INCLUDE:
+- Bash commands Claude can't guess (build, test, lint, deploy commands)
+- Code style rules that DIFFER from language defaults
+- Testing instructions and preferred test runners
+- Repo etiquette (branch naming, PR conventions, commit message format)
+- Architectural decisions specific to this project
+- Developer environment quirks (required env vars, setup steps)
+- Common gotchas or non-obvious behaviors
+
+=E2=9D=8C EXCLUDE:
+- Anything Claude can figure out by reading the code
+- Standard language conventions Claude already knows
+- Detailed API documentation (link to docs instead)
+- Information that changes frequently
+- Long explanations or tutorials
+- File-by-file descriptions of the codebase
+- Self-evident practices like "write clean code" or "follow best practices"
+
+**4. Use a flat, direct format.**
+Use short markdown headings and bullet points. No prose paragraphs. No leng=
+thy rationale. Think of it as a cheat sheet, not a README.
+
+**5. Structure with these sections (only include sections that are relevant=
+):**
+
+```markdown
+# Project Overview
+(1-2 sentences max =E2=80=94 what this project is)
+
+# Commands
+(Build, test, lint, format, deploy =E2=80=94 the exact commands)
+
+# Code Style
+(Only rules that differ from defaults or that Claude gets wrong)
+
+# Architecture
+(High-level structure decisions Claude needs to know =E2=80=94 not a file t=
+ree)
+
+# Testing
+(How to run tests, preferred patterns, what to avoid)
+
+# Workflow
+(Branch naming, PR process, commit conventions)
+
+# Common Gotchas
+(Non-obvious things that cause bugs or confusion)
+```
+
+**6. Use emphasis sparingly for critical rules.**
+Mark truly critical rules with "IMPORTANT:" or "YOU MUST" to improve adhere=
+nce. Don't overuse this or it loses its effect.
+
+**7. Use @imports for supplementary content.**
+If there is relevant info in README.md, package.json, or other docs, refere=
+nce them with `@path/to/file` rather than duplicating content.
+
+**8. Make it version-controllable.**
+Write it so the team can check it into git and contribute. Avoid personal p=
+references =E2=80=94 keep it project-level.
+
+### Your Task
+
+1. Read the existing CLAUDE.md (if any) and note what's useful vs what's bl=
+oat.
+2. Explore the repo: package.json (or equivalent), directory structure, tes=
+t setup, CI config, linting config, build system.
+3. Write a new CLAUDE.md that:
+   - Fits the best practices above
+   - Captures the real commands, conventions, and quirks of THIS repo
+   - Is as short as possible while covering everything Claude actually need=
+s
+   - Uses @ imports to reference existing docs where appropriate instead of=
+ duplicating
+   - Omits any section that isn't relevant to this project
+4. Show me the result before writing it. Explain what you included and what=
+ you deliberately left out (and why).</pre>
+</div>
+</div>
+<h3 local-id=3D"94ba0349bfab" id=3D"ClaudeCodePracticalGuide-Model&amp;Mode=
+Controls">Model &amp; Mode Controls</h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"fd=
+33aee1-b2b0-4e07-975a-07650574c04f" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"7f60cb41-9f3f-42d8-a78e-263922ff88ac">
+<th data-local-id=3D"7a58e824-fcb2-44ee-a9e7-d446f7d4b902" class=3D"conflue=
+nceTh">
+<p local-id=3D"bfb274b87f6d">Command</p></th>
+<th data-local-id=3D"3886dc90-af35-49ae-8cf1-821049cb144a" class=3D"conflue=
+nceTh">
+<p local-id=3D"22d5f010f457">What It Does</p></th>
+</tr>
+<tr data-local-id=3D"09186ab4-9cf6-47d8-a716-14f955b8c9c3">
+<td data-local-id=3D"1f08dbd0-4a01-42d1-8599-3991cc49be9c" class=3D"conflue=
+nceTd">
+<p local-id=3D"bc5cb4b62335"><code>/model</code></p></td>
+<td data-local-id=3D"85e235a7-1d7b-446e-86cf-6ba261d7c51f" class=3D"conflue=
+nceTd">
+<p local-id=3D"5cd5b9fa0596">Switch models mid-session. Use <code>/model so=
+nnet</code> for most work (cheaper, handles 80% of tasks). Switch to <code>=
+/model opus</code> for complex architecture or tricky debugging. Switch to =
+<code>/model haiku</code> for mechanical, high-volume tasks.</p></td>
+</tr>
+<tr data-local-id=3D"0cacec63-eab1-47e9-a5ed-8ae4cd9024b0">
+<td data-local-id=3D"debb3c70-d42f-43c0-8049-ef3baf43006a" class=3D"conflue=
+nceTd">
+<p local-id=3D"334b3de2fbf2"><code>/effort</code></p></td>
+<td data-local-id=3D"394beb71-dee5-496d-8fbd-fd8bd894a4f0" class=3D"conflue=
+nceTd">
+<p local-id=3D"64c506c5080e">Adjust reasoning depth: <code>low</code> for q=
+uick tasks, <code>medium</code> for standard work, <code>high</code> for de=
+ep analysis. Lower effort =3D fewer tokens =3D lower cost.</p></td>
+</tr>
+<tr data-local-id=3D"66100117-cbea-46ba-8ae8-04b54a55033f">
+<td data-local-id=3D"73d281ba-82cd-4499-b490-46ba2cda96a9" class=3D"conflue=
+nceTd">
+<p local-id=3D"7398428c9f62"><code>/plan</code></p></td>
+<td data-local-id=3D"6334bf8a-a757-407b-90ad-ac57fb803e91" class=3D"conflue=
+nceTd">
+<p local-id=3D"60c63a5030fe">Toggles plan mode. Claude proposes each action=
+ and waits for your approval before executing. Good for unfamiliar codebase=
+s or reviewing a large refactor step by step.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 local-id=3D"7c3812da414b" id=3D"ClaudeCodePracticalGuide-Project&amp;En=
+vironment">Project &amp; Environment</h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"b0=
+4f2273-da35-488f-864f-fc73011cd545" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"c1aa404e-031e-4fb2-9cfd-c654b26a17a4">
+<th data-local-id=3D"3653868b-b62b-45fb-9ac3-3e0aadc256f9" class=3D"conflue=
+nceTh">
+<p local-id=3D"fca646d93cb8">Command</p></th>
+<th data-local-id=3D"44ab2652-ec1d-49d2-996e-44557a7e96ed" class=3D"conflue=
+nceTh">
+<p local-id=3D"5e497b295bf5">What It Does</p></th>
+</tr>
+<tr data-local-id=3D"06967aa4-e42d-495f-aeb3-5034a283c81c">
+<td data-local-id=3D"7e633b51-e356-461b-b7bf-4a18effc10ce" class=3D"conflue=
+nceTd">
+<p local-id=3D"c197b5b8e71d"><code>/add-dir</code></p></td>
+<td data-local-id=3D"7c820ef4-a113-478a-b44d-0032a96b1ad8" class=3D"conflue=
+nceTd">
+<p local-id=3D"a6370cab8c67">Add additional working directories to the sess=
+ion. Useful for monorepos or when you need context from multiple packages.<=
+/p></td>
+</tr>
+<tr data-local-id=3D"bf888956-8f15-46b0-bfa5-3d52bdad1c16">
+<td data-local-id=3D"45392e19-9356-4047-902d-e4738f2419c0" class=3D"conflue=
+nceTd">
+<p local-id=3D"3d9a73e502f4"><code>/config</code></p></td>
+<td data-local-id=3D"2434cb49-f137-475f-b561-f44e0484db57" class=3D"conflue=
+nceTd">
+<p local-id=3D"6b575b6a8802">Opens settings interface for model choice, too=
+l permissions, and project configuration.</p></td>
+</tr>
+<tr data-local-id=3D"ebdd5a56-81d6-43f1-8095-d150953c2de5">
+<td data-local-id=3D"912b27ef-0608-435b-9be7-32f29e454c8c" class=3D"conflue=
+nceTd">
+<p local-id=3D"2fe97ad8cb84"><code>/permissions</code></p></td>
+<td data-local-id=3D"5c6392d5-d076-4e3a-a2f5-35cf5acbf229" class=3D"conflue=
+nceTd">
+<p local-id=3D"5d1fe0dfde3b">Manage which tools Claude can use automaticall=
+y vs. which require approval.</p></td>
+</tr>
+<tr data-local-id=3D"47cd01ec-462e-4719-9a09-807799a10f99">
+<td data-local-id=3D"b0006dad-085c-498c-b77b-0ed1754124dc" class=3D"conflue=
+nceTd">
+<p local-id=3D"92c72e778f85"><code>/doctor</code></p></td>
+<td data-local-id=3D"8f2cf4e6-ebe1-43e2-87ec-8f26260b7369" class=3D"conflue=
+nceTd">
+<p local-id=3D"c23bd750d75b">Checks installation health. Run after installi=
+ng, upgrading, or when something feels off.</p></td>
+</tr>
+<tr data-local-id=3D"95732649-ffa9-41bb-8bd5-dbaea30e8041">
+<td data-local-id=3D"6c8bf45c-50ae-438c-9141-e368b69343cf" class=3D"conflue=
+nceTd">
+<p local-id=3D"50e9e928b22a"><code>/status</code></p></td>
+<td data-local-id=3D"1639d3dc-77ec-43d1-b97e-6f34eaf38817" class=3D"conflue=
+nceTd">
+<p local-id=3D"85019f995617">Displays current config: active model, permiss=
+ion mode, connected MCP servers, tool state.</p></td>
+</tr>
+<tr data-local-id=3D"ac640e30-2f53-4ff4-a578-5564ff52a09f">
+<td data-local-id=3D"2e1e5856-ea27-4eb2-90e7-09575d18ad8b" class=3D"conflue=
+nceTd">
+<p local-id=3D"8c65bd8e7450"><code>/mcp</code></p></td>
+<td data-local-id=3D"dee38fdc-cdc6-47f9-b75f-9cdfc4061056" class=3D"conflue=
+nceTd">
+<p local-id=3D"1935b8c99740">Manage MCP (Model Context Protocol) server con=
+nections. MCP servers expose external tools and services as slash commands.=
+</p></td>
+</tr>
+<tr data-local-id=3D"de4be7f6-b59c-461f-a64d-d6bc01a848f0">
+<td data-local-id=3D"d37f986b-ad7a-4884-9a67-f41970d61ed1" class=3D"conflue=
+nceTd">
+<p local-id=3D"c1150d6745ba"><code>/install-github-app</code></p></td>
+<td data-local-id=3D"a9dbd678-3d83-4d5c-82c0-937dd6ffd62b" class=3D"conflue=
+nceTd">
+<p local-id=3D"0df47f613643"><span class=3D"inline-comment-marker" data-ref=
+=3D"c98b24ac-ce72-4636-bf75-5ebea92b2b78">Sets up the Claude GitHub App for=
+ PR workflows via GitHub Actions.</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 local-id=3D"b345756d0a3a" id=3D"ClaudeCodePracticalGuide-CodeReview&amp=
+;Navigation">Code Review &amp; Navigation</h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"1a=
+516057-0ac3-4d5a-8335-48cb45a741cd" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"57b74fa8-85fc-4763-9102-3736878161b8">
+<th data-local-id=3D"a9dbc203-87d1-4687-8ad1-9245e34b7737" class=3D"conflue=
+nceTh">
+<p local-id=3D"aa0b1ba9ef40">Command</p></th>
+<th data-local-id=3D"8dff56d4-1270-4f5d-854d-b0d16ccaa503" class=3D"conflue=
+nceTh">
+<p local-id=3D"ba3e6d734377">What It Does</p></th>
+</tr>
+<tr data-local-id=3D"17cbe202-6656-4eb7-98fa-c00b548262e2">
+<td data-local-id=3D"6ba516cd-99be-4356-bfd5-a43c0893119e" class=3D"conflue=
+nceTd">
+<p local-id=3D"9f832d90ce61"><code>/diff</code></p></td>
+<td data-local-id=3D"2f808d68-6812-4687-b922-647dcee5c39f" class=3D"conflue=
+nceTd">
+<p local-id=3D"7802127f7b32">Opens an interactive diff viewer showing all c=
+hanges Claude has made in the session. Use as a checkpoint after a series o=
+f edits, before moving on.</p></td>
+</tr>
+<tr data-local-id=3D"102936a1-fe0b-4a07-81cb-d6ed3febcb63">
+<td data-local-id=3D"fb75138a-8cd0-4b77-9906-6f13cc922b0e" class=3D"conflue=
+nceTd">
+<p local-id=3D"9b4893064cb3"><code>/review</code></p></td>
+<td data-local-id=3D"33ec37e8-8f28-4109-975a-270822d6b1a2" class=3D"conflue=
+nceTd">
+<p local-id=3D"fffd56838f3f"><span class=3D"inline-comment-marker" data-ref=
+=3D"f663c4a8-9150-4e16-b4e5-aa329f9becea">Reviews a pull request. Requires =
+</span><code><span class=3D"inline-comment-marker" data-ref=3D"f663c4a8-915=
+0-4e16-b4e5-aa329f9becea">gh</span></code><span class=3D"inline-comment-mar=
+ker" data-ref=3D"f663c4a8-9150-4e16-b4e5-aa329f9becea"> CLI to be installed=
+ and authenticated. Usage: </span><code><span class=3D"inline-comment-marke=
+r" data-ref=3D"f663c4a8-9150-4e16-b4e5-aa329f9becea">/review 42</span></cod=
+e><span class=3D"inline-comment-marker" data-ref=3D"f663c4a8-9150-4e16-b4e5=
+-aa329f9becea"> (reviews PR #42).</span></p></td>
+</tr>
+<tr data-local-id=3D"884623d7-1806-488d-9537-cbbf6c63b5cf">
+<td data-local-id=3D"792dad93-438c-4507-9be1-39be5c0fd691" class=3D"conflue=
+nceTd">
+<p local-id=3D"a23da5df53c6"><code>/export</code></p></td>
+<td data-local-id=3D"5d52dca3-1f02-461d-a024-4468a5dcef9e" class=3D"conflue=
+nceTd">
+<p local-id=3D"b973105405c1">Export the conversation to a file or clipboard=
+. Useful for saving context from tricky debugging sessions as documentation=
+.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 local-id=3D"9a9460893114" id=3D"ClaudeCodePracticalGuide-OtherUsefulBui=
+lt-Ins">Other Useful Built-Ins</h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"cd=
+e346ba-2458-4416-8e25-3ef1e9bda833" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"01538201-1083-48e1-a191-a1e4273f82c5">
+<th data-local-id=3D"ef8ef61d-ba62-45b0-8699-74b14b9bfe0b" class=3D"conflue=
+nceTh">
+<p local-id=3D"b4c5f9e24a68">Command</p></th>
+<th data-local-id=3D"dae3f57c-9dbd-4c74-970f-a45a65f106cf" class=3D"conflue=
+nceTh">
+<p local-id=3D"ca7c100e659b">What It Does</p></th>
+</tr>
+<tr data-local-id=3D"5a444701-42b1-48a0-b8b1-a6b6d880f21b">
+<td data-local-id=3D"07f56ed1-401c-4a91-ba68-403b1669c0c3" class=3D"conflue=
+nceTd">
+<p local-id=3D"053a6fb9bdec"><code>/help</code></p></td>
+<td data-local-id=3D"f768ec1c-a8c6-4275-b9e3-ea750563e3b2" class=3D"conflue=
+nceTd">
+<p local-id=3D"01e51e1bc2b1">Lists all available commands including custom =
+ones.</p></td>
+</tr>
+<tr data-local-id=3D"86133834-7c5b-401e-8d19-ca67792a0a7f">
+<td data-local-id=3D"3eac56c8-bcd7-4c2f-b6ae-270e12005c99" class=3D"conflue=
+nceTd">
+<p local-id=3D"b3987d14d946"><code>/exit</code></p></td>
+<td data-local-id=3D"f31a68dd-1cc4-457c-bb57-00141dfe1314" class=3D"conflue=
+nceTd">
+<p local-id=3D"9d9afadda8c3">Ends the current session.</p></td>
+</tr>
+<tr data-local-id=3D"13ecc046-cbe4-4220-96c8-83880064c499">
+<td data-local-id=3D"34479580-568a-4bc8-bcf8-8a3cb666126b" class=3D"conflue=
+nceTd">
+<p local-id=3D"476de9216466"><code>/agents</code></p></td>
+<td data-local-id=3D"ac27099e-91d0-4ba8-9c60-f5cf7632c1aa" class=3D"conflue=
+nceTd">
+<p local-id=3D"79d7af043186">Manage custom AI subagents.</p></td>
+</tr>
+<tr data-local-id=3D"93098d3e-f13a-4aa7-9523-fb4c7bc10126">
+<td data-local-id=3D"a6162422-597a-40cf-96d5-8495c445a06a" class=3D"conflue=
+nceTd">
+<p local-id=3D"bc7e040f141b"><code>/bashes</code></p></td>
+<td data-local-id=3D"cc526cef-69f3-4ced-9dc8-5679fe874e88" class=3D"conflue=
+nceTd">
+<p local-id=3D"c8eb34cf5574">List and manage background tasks.</p></td>
+</tr>
+<tr data-local-id=3D"646b3f88-9df7-41f2-94d2-aad6ada663b2">
+<td data-local-id=3D"78cab87a-02ca-4670-8b2b-66d80f7d152a" class=3D"conflue=
+nceTd">
+<p local-id=3D"b75d2f327b16"><code>/hooks</code></p></td>
+<td data-local-id=3D"bcdc9d7c-a4dc-43ed-9b5e-0975dbde6234" class=3D"conflue=
+nceTd">
+<p local-id=3D"140b9dc8a3e7">Manage hook configurations (lifecycle event au=
+tomations).</p></td>
+</tr>
+<tr data-local-id=3D"60e6ca3c-ad07-455d-8869-3d4f71ad86b8">
+<td data-local-id=3D"298ed5d1-a9a9-4017-98cd-ea2c13b81d9f" class=3D"conflue=
+nceTd">
+<p local-id=3D"7b9fd3682a91"><code>/bug</code></p></td>
+<td data-local-id=3D"08244a5c-63d7-4e4b-a670-06602cc94c0f" class=3D"conflue=
+nceTd">
+<p local-id=3D"84f5fc583aac">Report bugs directly to Anthropic.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr local-id=3D"adc3c0ee-142a-4d2b-96e9-2148d56d485b">
+<h2 local-id=3D"07383b5da951" id=3D"ClaudeCodePracticalGuide-BundledSkills"=
+>Bundled Skills</h2>
+<p local-id=3D"cb8e4dc79b23">Bundled skills ship with Claude Code and are a=
+vailable in every session. They are different from built-in commands: while=
+ built-in commands execute fixed logic, skills are prompt-based playbooks t=
+hat let Claude orchestrate multi-step workflows, spawn subagents, read file=
+s, and adapt to your codebase. You invoke them the same way with <code>/</c=
+ode>.</p>
+<h3 local-id=3D"57ec1fdff5e8" id=3D"ClaudeCodePracticalGuide-/simplify">/si=
+mplify</h3>
+<p local-id=3D"48d95fa150a4">After making changes, <code>/simplify</code> r=
+eviews your recently changed files by spawning <strong>three parallel revie=
+w agents</strong>, each examining the code from a different angle: reuse op=
+portunities, quality issues, and efficiency improvements. It fixes issues a=
+utomatically and skips false positives.</p>
+<p local-id=3D"d74fda39de4d">This is the automated code review step between=
+ "it works" and "it's ready to merge." Use it before every PR.</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">/sim=
+plify
+/simplify focus on error handling
+/simplify check for unnecessary dependencies</pre>
+</div>
+</div>
+<h3 local-id=3D"9bf02a0b8405" id=3D"ClaudeCodePracticalGuide-/batch">/batch=
+</h3>
+<p local-id=3D"b023e155ba38">Describe a codebase-wide change and <code>/bat=
+ch</code> researches your project, breaks the work into 5=E2=80=9330 indepe=
+ndent units, shows you a plan for approval, then spawns one background agen=
+t per unit in <strong>isolated git worktrees</strong>. Each agent implement=
+s its piece, runs tests, and can open a PR.</p>
+<p local-id=3D"5ddcd34a7aef">The key: the instruction needs to describe a <=
+strong>pattern</strong> that applies uniformly across files. It is for "rep=
+lace all moment.js imports with dayjs", not "rewrite the auth system."</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">/bat=
+ch migrate src/ from class components to functional components
+/batch rename all API endpoints from camelCase to snake_case
+/batch add input validation to all service layer methods</pre>
+</div>
+</div>
+<blockquote local-id=3D"84ea9b75-d5f2-479c-93af-562fc3c7fa37">
+<p local-id=3D"e4fa527567e1"><strong>Tip:</strong> <code>/batch</code> requ=
+ires a git repository. Each agent works in its own worktree so nothing conf=
+licts.</p>
+</blockquote>
+<h3 local-id=3D"e96d941f8234" id=3D"ClaudeCodePracticalGuide-/review">/revi=
+ew</h3>
+<p local-id=3D"1681b6fa37bd">Performs a thorough code review. It examines y=
+our changes for bugs, security issues, performance problems, and style inco=
+nsistencies. Unlike <code>/simplify</code> which auto-fixes, <code>/review<=
+/code> provides detailed feedback like a human reviewer would.</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">/rev=
+iew</pre>
+</div>
+</div>
+<h3 local-id=3D"4ec28529d3ce" id=3D"ClaudeCodePracticalGuide-/debug">/debug=
+</h3>
+<p local-id=3D"5f3ae88e736d">When a Claude Code session produces unexpected=
+ results, <code>/debug</code> troubleshoots by reading the session debug lo=
+g and diagnosing what went wrong.</p>
+<h3 local-id=3D"8325d1949aae" id=3D"ClaudeCodePracticalGuide-/claude-api">/=
+claude-api</h3>
+<p local-id=3D"1730684db02f">Activates automatically when Claude detects co=
+de that imports Anthropic SDK packages. Provides accurate, up-to-date guida=
+nce for working with the Anthropic API.</p>
+<h3 local-id=3D"75de04a41a16" id=3D"ClaudeCodePracticalGuide-/loop">/loop</=
+h3>
+<p local-id=3D"9aec66ce8672">Runs a prompt repeatedly on a schedule while y=
+our session stays open. Useful for continuous monitoring tasks or iterative=
+ refinement.</p>
+<hr local-id=3D"557b1198-78e9-42f4-aacc-31d7613d0c00">
+<h2 local-id=3D"f35265b4c496" id=3D"ClaudeCodePracticalGuide-CustomSlashCom=
+mands(Skills)">Custom Slash Commands (Skills)</h2>
+<p local-id=3D"b5e7f64dc9c4">This is where Claude Code becomes truly powerf=
+ul for your team. Custom skills let you encode your team's specific workflo=
+ws, conventions, and processes into reusable slash commands that anyone on =
+the team can invoke.</p>
+<h3 local-id=3D"061335656ba2" id=3D"ClaudeCodePracticalGuide-HowSkillsWork"=
+>How Skills Work</h3>
+<p local-id=3D"c8baedd8f2d8">A skill is a <code>SKILL.md</code> file inside=
+ a folder in <code>.claude/skills/</code>. The folder name becomes the slas=
+h command. The file contains YAML frontmatter (metadata) and markdown instr=
+uctions that Claude follows when the skill is invoked.</p>
+<h3 local-id=3D"c5237a4b3994" id=3D"ClaudeCodePracticalGuide-WhereSkillsLiv=
+e">Where Skills Live</h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"1d=
+ec22fd-63e6-48db-a0c0-98aa307ded5e" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"95964566-b2d0-4e1e-8dd1-cd0819e3a8ce">
+<th data-local-id=3D"2bfdd4e9-4604-4b78-bfe2-6f645f29dd98" class=3D"conflue=
+nceTh">
+<p local-id=3D"fd29d377ad0b">Location</p></th>
+<th data-local-id=3D"3ec5cd76-3519-4267-a31a-2fc505028212" class=3D"conflue=
+nceTh">
+<p local-id=3D"b781cbb6bfde">Scope</p></th>
+</tr>
+<tr data-local-id=3D"76156bf5-65d7-4bdd-b677-7cf978411c75">
+<td data-local-id=3D"2f1fa94d-c48a-401d-98ea-ed422f351c51" class=3D"conflue=
+nceTd">
+<p local-id=3D"e446eaa672fd"><code>.claude/skills/</code></p></td>
+<td data-local-id=3D"06c67473-2687-4e1b-b171-4b2f2736ce7a" class=3D"conflue=
+nceTd">
+<p local-id=3D"250aa93c8bfa">Project-level. Shared with the team via git. E=
+veryone who clones the repo gets these commands.</p></td>
+</tr>
+<tr data-local-id=3D"542497ba-590d-4dcc-a1de-9374aa4adb45">
+<td data-local-id=3D"e6334cb7-0138-42c1-be52-a38b4e1157b3" class=3D"conflue=
+nceTd">
+<p local-id=3D"305966bea825"><code>~/.claude/skills/</code></p></td>
+<td data-local-id=3D"ea8c60f4-fe2d-47ba-a412-22f575676248" class=3D"conflue=
+nceTd">
+<p local-id=3D"f60402cb0c74">Personal. Available in all your projects, but =
+only for you.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"136914e0f2e9">The legacy <code>.claude/commands/</code> path=
+ still works. Both locations create the same <code>/slash-command</code>. S=
+kills are the recommended approach going forward because they support addit=
+ional features like supporting files, frontmatter control, and automatic in=
+vocation.</p>
+<h3 local-id=3D"0f3e8c9808b6" id=3D"ClaudeCodePracticalGuide-CreatingaSkill=
+:StepbyStep">Creating a Skill: Step by Step</h3>
+<ol start=3D"1" local-id=3D"98c4a4e5ef63">
+<li local-id=3D"0f5a3d0dc688">
+<p local-id=3D"52151f190574"><strong>Create the directory</strong> for your=
+ skill:</p></li>
+</ol>
+<p local-id=3D"0c071597c948">bash</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">mkdi=
+r -p .claude/skills/deploy</pre>
+</div>
+</div>
+<ol start=3D"2" local-id=3D"862bdebf855d">
+<li local-id=3D"a548590948a0">
+<p local-id=3D"3df4e716143b"><strong>Create the SKILL.md file</strong> with=
+ frontmatter and instructions:</p></li>
+</ol>
+<p local-id=3D"21726f72159b">markdown</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">---
+name: deploy
+description: Deploy the app to staging or production.
+allowed-tools: Bash(npm run:*), Bash(git:*)
+argument-hint: [environment]
+model: sonnet
+---
+
+Deploy the application to $ARGUMENTS environment:
+1. Run the test suite first
+2. Build the production bundle
+3. Deploy using the appropriate script
+4. Verify the deployment health check</pre>
+</div>
+</div>
+<ol start=3D"3" local-id=3D"fc06ecc0a942">
+<li local-id=3D"07856e4f2ebb">
+<p local-id=3D"18cf9e5cd82d"><strong>Invoke it:</strong> Type <code>/deploy=
+ staging</code> in your session.</p></li>
+</ol>
+<h3 local-id=3D"4e4be9541757" id=3D"ClaudeCodePracticalGuide-FrontmatterOpt=
+ions">Frontmatter Options</h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"ba=
+827307-ece7-4762-8516-bbd29cef5042" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"1737b5be-cc97-4d86-bacb-79537b3f806b">
+<th data-local-id=3D"db22fab6-52c2-4cc5-bf36-4c04fffd345e" class=3D"conflue=
+nceTh">
+<p local-id=3D"23d5e79e3d61">Field</p></th>
+<th data-local-id=3D"88f4eccc-c95f-4716-a9bd-77046a475a08" class=3D"conflue=
+nceTh">
+<p local-id=3D"3841ed6a5daa">Purpose</p></th>
+</tr>
+<tr data-local-id=3D"d04aacbf-822e-47c7-a019-1aacce7b225f">
+<td data-local-id=3D"479b4250-057e-4cd6-84d3-703530baeaae" class=3D"conflue=
+nceTd">
+<p local-id=3D"0636c4d4ca3d"><code>name</code></p></td>
+<td data-local-id=3D"7760017c-4c09-40b4-b382-6a9fc3f323fb" class=3D"conflue=
+nceTd">
+<p local-id=3D"ff3ca675b002">The slash command name (becomes <code>/name</c=
+ode>).</p></td>
+</tr>
+<tr data-local-id=3D"9d45caf9-db4f-4b36-b530-76a7ea3ba2b6">
+<td data-local-id=3D"26423fc3-92c5-4e9b-87d9-91a244ea0a14" class=3D"conflue=
+nceTd">
+<p local-id=3D"c15592fb7b41"><code>description</code></p></td>
+<td data-local-id=3D"f909d1b7-422a-4cf4-8e6f-a149f9e53236" class=3D"conflue=
+nceTd">
+<p local-id=3D"72620954b017">Helps Claude auto-detect when to use this skil=
+l. Front-load the key use case; max 250 characters.</p></td>
+</tr>
+<tr data-local-id=3D"a53e9b05-2f0c-413e-a06d-193cbcc60a8b">
+<td data-local-id=3D"131bc6c8-6444-45d5-8982-53bccf3d7826" class=3D"conflue=
+nceTd">
+<p local-id=3D"170fb6b09ec6"><code>allowed-tools</code></p></td>
+<td data-local-id=3D"d0b5e182-9f7a-4d4c-82ac-b8063ce9a191" class=3D"conflue=
+nceTd">
+<p local-id=3D"080a72f3a6f9">Restrict which tools Claude can use (e.g., <co=
+de>Read</code>, <code>Grep</code>, <code>Glob</code>, <code>Bash(npm test:*=
+)</code>).</p></td>
+</tr>
+<tr data-local-id=3D"b992988f-ee45-4187-906b-9cdfbaadd094">
+<td data-local-id=3D"f662b7d9-1d6f-4f3b-9344-79bb72f57fd8" class=3D"conflue=
+nceTd">
+<p local-id=3D"49aee78b1f9d"><code>model</code></p></td>
+<td data-local-id=3D"18a2b81e-1014-470e-9783-dba6550a31f1" class=3D"conflue=
+nceTd">
+<p local-id=3D"bde21e962d25">Override which model runs the skill (<code>son=
+net</code>, <code>opus</code>, <code>haiku</code>).</p></td>
+</tr>
+<tr data-local-id=3D"68fe18e2-f0c7-4785-b475-8a650f853d86">
+<td data-local-id=3D"549dbfd3-9754-484e-9a8c-c4ec5261aaa9" class=3D"conflue=
+nceTd">
+<p local-id=3D"bf50fe30bf3e"><code>argument-hint</code></p></td>
+<td data-local-id=3D"4218d042-cf3a-4a8e-aa36-8cd8b5c09f5c" class=3D"conflue=
+nceTd">
+<p local-id=3D"405f68f53603">Shows a hint in autocomplete (e.g., <code>[env=
+ironment]</code> or <code>&lt;file&gt;</code>).</p></td>
+</tr>
+<tr data-local-id=3D"0fe12c98-6735-40fd-bb62-f3885ccefee0">
+<td data-local-id=3D"28a80801-7337-44b8-9996-faa627b4576d" class=3D"conflue=
+nceTd">
+<p local-id=3D"39534bf4ef26"><code>context</code></p></td>
+<td data-local-id=3D"3a663efb-071d-44f4-aaf5-4a96e22bd917" class=3D"conflue=
+nceTd">
+<p local-id=3D"c3435c074073">Set to <code>fork</code> to run in an isolated=
+ subagent with its own context window.</p></td>
+</tr>
+<tr data-local-id=3D"8b1bd74a-26e8-40be-b7e9-b712f25d1380">
+<td data-local-id=3D"bca3272f-8e0a-4722-87f9-3734234ff6be" class=3D"conflue=
+nceTd">
+<p local-id=3D"d1e8951626ba"><code>agent</code></p></td>
+<td data-local-id=3D"030bce2f-9aa6-4636-aff0-acf7d7386920" class=3D"conflue=
+nceTd">
+<p local-id=3D"54accb2bde8b">Which subagent to use: <code>Explore</code>, <=
+code>Plan</code>, <code>general-purpose</code>, or a custom agent from <cod=
+e>.claude/agents/</code>.</p></td>
+</tr>
+<tr data-local-id=3D"8fcee0c9-5df8-42c9-9a12-513b865e5c46">
+<td data-local-id=3D"57036bb5-6a0a-4420-af7e-73edbb1f4861" class=3D"conflue=
+nceTd">
+<p local-id=3D"e7965b5fc6c8"><code>disable-model-invocation</code></p></td>
+<td data-local-id=3D"e0f16403-0516-4b21-b75e-2e91af0b5cc7" class=3D"conflue=
+nceTd">
+<p local-id=3D"08aa9aa8e5c4">Set to <code>true</code> to prevent Claude fro=
+m auto-loading the skill; user must invoke it manually.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 local-id=3D"a8f782657783" id=3D"ClaudeCodePracticalGuide-$ARGUMENTSVari=
+able">$ARGUMENTS Variable</h3>
+<p local-id=3D"fdab3c355842">Use <code>$ARGUMENTS</code> in your skill cont=
+ent to capture whatever text is passed after the command name.</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">/dep=
+loy staging       =E2=86=92 $ARGUMENTS =3D "staging"
+/fix-issue 123 high   =E2=86=92 $ARGUMENTS =3D "123 high"</pre>
+</div>
+</div>
+<h3 local-id=3D"83c2c08ccea2" id=3D"ClaudeCodePracticalGuide-PracticalSkill=
+Examples">Practical Skill Examples</h3>
+<p local-id=3D"4c920b543058"><strong>Team code review with your conventions=
+:</strong></p>
+<p local-id=3D"779103a7a560">markdown</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">---
+name: team-review
+description: Review code against our team standards.
+allowed-tools: Read, Grep, Glob
+---
+Review the recent changes against our team standards:
+1. Check for proper error handling patterns
+2. Verify all API calls have retry logic
+3. Ensure TypeScript strict mode compliance
+4. Validate test coverage for changed files</pre>
+</div>
+</div>
+<p local-id=3D"d2e532327abe"><strong>Quick git commit on a cheaper model:</=
+strong></p>
+<p local-id=3D"24a917051343">markdown</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">---
+name: commit
+description: Create a git commit with a descriptive message.
+allowed-tools: Bash(git add:*), Bash(git status:*), Bash(git commit:*)
+argument-hint: [message]
+model: haiku
+---
+Create a well-formatted commit for the current changes.
+Use conventional commit format. $ARGUMENTS</pre>
+</div>
+</div>
+<p local-id=3D"63ee22b083ad"><strong>Deep research in a forked context:</st=
+rong></p>
+<p local-id=3D"7d0a47356dd0">markdown</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">---
+name: deep-research
+description: Research a topic thoroughly.
+context: fork
+agent: Explore
+---
+Research $ARGUMENTS thoroughly:
+1. Find relevant files using Glob and Grep
+2. Read and analyze the code
+3. Summarize findings with specific file references</pre>
+</div>
+</div>
+<blockquote local-id=3D"bdf73974-7e26-4b29-b3c2-b5b098e5e4a2">
+<p local-id=3D"e4454af87070"><strong>Tip:</strong> Skills with <code>contex=
+t: fork</code> run in an isolated subagent. The subagent's output stays in =
+its own context, keeping your main session clean. This is ideal for researc=
+h or verbose operations.</p>
+</blockquote>
+<hr local-id=3D"1c200312-a8c8-4eb8-b941-452a5a8c01f3">
+<h2 local-id=3D"f5ba2d566ced" id=3D"ClaudeCodePracticalGuide-Plugins">Plugi=
+ns</h2>
+<p local-id=3D"e8fe80253090">Plugins are bundles of related skills, agents,=
+ and hooks packaged in a git repository. Anthropic has a built-in <code>/pl=
+ugin</code> command for discovering and installing them.</p>
+<p local-id=3D"a5756d8bdcd3">bash</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence"># Ad=
+d a plugin marketplace
+/plugin marketplace add https://github.com/some-org/plugins
+
+# Install a specific plugin
+/plugin install plugin-name</pre>
+</div>
+</div>
+<p local-id=3D"39e28f1b42f4">Community plugin repositories like <a class=3D=
+"external-link" href=3D"https://github.com/hesreallyhim/awesome-claude-code=
+" rel=3D"nofollow">awesome-claude-code</a> on GitHub curate collections of =
+production-ready skills covering everything from security scanning to TDD w=
+orkflows to full Agile pipelines. If your team has shared workflows, packag=
+ing them as a plugin is the cleanest way to distribute them across everyone=
+'s environment.</p>
+<hr local-id=3D"526854bd-5778-4684-9ef6-e88db7e1c937">
+<h2 local-id=3D"02c5fcd57110" id=3D"ClaudeCodePracticalGuide-Subagents">Sub=
+agents</h2>
+<p local-id=3D"54905933e9a8">Subagents are focused worker agents that Claud=
+e spawns within your session to handle specific tasks. They run in their ow=
+n context window, do their work, and report results back to the main agent.=
+ Think of them as contractors you send on separate errands.</p>
+<h3 local-id=3D"32bfcea9788f" id=3D"ClaudeCodePracticalGuide-WhentoUseSubag=
+ents">When to Use Subagents</h3>
+<p local-id=3D"bc3d45681603">Subagents are ideal for tasks that would pollu=
+te your main context: reading many files, running verbose test suites, rese=
+arching a question, or verifying something. The subagent's output stays con=
+tained, and only the summary comes back to you.</p>
+<h3 local-id=3D"52131beb56d9" id=3D"ClaudeCodePracticalGuide-HowTheyWork">H=
+ow They Work</h3>
+<p local-id=3D"1c8a4187a32a">You don't invoke subagents with a slash comman=
+d. Instead, <strong>skills can spawn them using the </strong><code>context:=
+ fork</code><strong> frontmatter option, or Claude spawns them automaticall=
+y</strong> when bundled skills like <code>/simplify</code> and <code>/batch=
+</code> need parallel workers. You can also define custom subagents in <cod=
+e>.claude/agents/</code> as markdown files with instructions for specific r=
+oles.</p>
+<h3 local-id=3D"4865c2b7e83e" id=3D"ClaudeCodePracticalGuide-Built-InAgentT=
+ypes">Built-In Agent Types</h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"75=
+613e9f-682c-4b7e-b06e-7a3ef52f7558" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"f50717a2-1454-4fec-bac8-32d05b74275f">
+<th data-local-id=3D"bd13d3af-5705-4adc-8022-aa8ca46a79e4" class=3D"conflue=
+nceTh">
+<p local-id=3D"ca29a2177cdd">Agent</p></th>
+<th data-local-id=3D"a32830f8-877a-4695-98a6-f3670ac146d3" class=3D"conflue=
+nceTh">
+<p local-id=3D"8a7b6436ac0c">Purpose</p></th>
+</tr>
+<tr data-local-id=3D"5377e206-1438-4115-b10d-50a6f7dbe45c">
+<td data-local-id=3D"6758b4ae-ccbf-4246-93e7-affad9165b7f" class=3D"conflue=
+nceTd">
+<p local-id=3D"b1020617f454"><code>Explore</code></p></td>
+<td data-local-id=3D"06f867f9-231f-4710-9788-b1089c1a1bbf" class=3D"conflue=
+nceTd">
+<p local-id=3D"ae4bdeefc49f">Read-only investigation. Good for research, fi=
+le scanning, and understanding code without making changes.</p></td>
+</tr>
+<tr data-local-id=3D"9a4cb2d8-5a83-41e4-ba46-e33960c61dbb">
+<td data-local-id=3D"2c0eb1b5-e490-4144-88ad-aad3eb35d675" class=3D"conflue=
+nceTd">
+<p local-id=3D"a3a038a55be9"><code>Plan</code></p></td>
+<td data-local-id=3D"20ac0622-c671-4b36-9b9d-14195b065aa7" class=3D"conflue=
+nceTd">
+<p local-id=3D"9c2d41a2b628">Analysis and planning. Proposes approaches wit=
+hout executing them.</p></td>
+</tr>
+<tr data-local-id=3D"ea628497-4d76-4a6d-9d34-dfd410f568c5">
+<td data-local-id=3D"06842c7c-6fc6-4913-a029-e8d9a3792e14" class=3D"conflue=
+nceTd">
+<p local-id=3D"061faeff74db"><code>general-purpose</code></p></td>
+<td data-local-id=3D"de6deeff-05ca-4020-a877-dd95fbf3f264" class=3D"conflue=
+nceTd">
+<p local-id=3D"6da16832ab0e">Full capabilities. Can read, write, and execut=
+e. Default for most skills.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 local-id=3D"5e69295690df" id=3D"ClaudeCodePracticalGuide-SubagentBestPr=
+actices">Subagent Best Practices</h3>
+<p local-id=3D"c1159cd35320">Keep subagent tasks focused. A subagent that r=
+eads 50 files and produces a 3-sentence summary is much better than dumping=
+ all 50 files into your main context. Max out at 3=E2=80=934 active subagen=
+ts; more than that tends to decrease productivity rather than increase it. =
+Use the <code>Explore</code> agent type for research tasks where you don't =
+want accidental file modifications.</p>
+<hr local-id=3D"d1ec0232-7d21-4d7d-b8c8-f267af0a64f4">
+<h2 local-id=3D"544bd2d53e4d" id=3D"ClaudeCodePracticalGuide-AgentTeams(Mul=
+ti-AgentWorkflows)">Agent Teams (Multi-Agent Workflows)</h2>
+<p local-id=3D"29a9b5827869">Agent Teams are Claude Code's experimental fea=
+ture for true multi-agent collaboration. One session acts as the team lead,=
+ coordinating work. Teammates are independent Claude Code instances, each w=
+ith their own context window, that can communicate directly with each other=
+ through a shared mailbox and task list.</p>
+<h3 local-id=3D"651f53b17538" id=3D"ClaudeCodePracticalGuide-Subagentsvs.Ag=
+entTeams">Subagents vs. Agent Teams</h3>
+<p local-id=3D"6311896870db">The key difference is communication. Subagents=
+ report back to the main agent and cannot talk to each other. If worker A d=
+iscovers something worker B needs, the main agent has to relay it. Agent Te=
+ams eliminate this bottleneck by enabling direct teammate-to-teammate messa=
+ging.</p>
+<p local-id=3D"23578fd90ca8"><strong>Use subagents</strong> for quick, focu=
+sed tasks that don't need inter-agent coordination. <strong>Use agent teams=
+</strong> when teammates genuinely need to share findings, challenge each o=
+ther's approaches, or coordinate across modules.</p>
+<h3 local-id=3D"f0e99f839e7a" id=3D"ClaudeCodePracticalGuide-EnablingAgentT=
+eams">Enabling Agent Teams</h3>
+<p local-id=3D"a6183b14ef5c">Agent Teams require Claude Code v2.1.32 or lat=
+er and are disabled by default. Enable them by adding the feature flag to y=
+our settings:</p>
+<p local-id=3D"1159af830ebe">json</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">// I=
+n ~/.claude/settings.json
+{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  }
+}</pre>
+</div>
+</div>
+<h3 local-id=3D"51cba80163ee" id=3D"ClaudeCodePracticalGuide-HowItWorks">Ho=
+w It Works</h3>
+<p local-id=3D"478bb0e80b49">Once enabled, describe what you want in natura=
+l language and Claude creates the team:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">crea=
+te an agent team with 3 teammates to refactor these modules in parallel</pr=
+e>
+</div>
+</div>
+<p local-id=3D"4fa012a81c03">The team lead analyzes the task, spawns teamma=
+tes, assigns work via a shared task list, and synthesizes results. Teammate=
+s load project context automatically (<code>CLAUDE.md</code>, MCP servers, =
+skills) but do not inherit the lead's conversation history. Use <strong>Shi=
+ft+Down</strong> to cycle through teammates and message them individually.<=
+/p>
+<h3 local-id=3D"7b47a0482231" id=3D"ClaudeCodePracticalGuide-BestUseCasesfo=
+rAgentTeams">Best Use Cases for Agent Teams</h3>
+<ul local-id=3D"cf558c37-6c16-4295-86c0-9faa4e1f45f9">
+<li local-id=3D"7f2458dc-ffdc-4de5-bdc1-0b8c7795d437">
+<p local-id=3D"1fc9b8bbf3e2"><strong>Research and review:</strong> Multiple=
+ teammates investigate different aspects of a problem simultaneously, share=
+ findings, and challenge each other's conclusions.</p></li>
+<li local-id=3D"a8edcfcb-dbe4-412d-baa1-ee3578f4d5b2">
+<p local-id=3D"a29af51e2090"><strong>New modules or features:</strong> Each=
+ teammate owns a separate component (frontend, backend, tests) without step=
+ping on each other's files.</p></li>
+<li local-id=3D"f5f5f599-f84d-4178-8639-c9fb903c2e4d">
+<p local-id=3D"06f09b09637f"><strong>Debugging with competing hypotheses:</=
+strong> Teammates test different theories in parallel and converge on the a=
+nswer faster.</p></li>
+<li local-id=3D"db9965dc-ffce-4797-afdd-32e30352f7c5">
+<p local-id=3D"704b711de47a"><strong>Cross-layer coordination:</strong> Cha=
+nges that span frontend, backend, and tests, each owned by a different team=
+mate.</p></li>
+</ul>
+<h3 local-id=3D"bf9cdd686396" id=3D"ClaudeCodePracticalGuide-WhenNottoUseAg=
+entTeams">When Not to Use Agent Teams</h3>
+<p local-id=3D"200ab28b8885">Agent Teams add coordination overhead and use =
+roughly 3=E2=80=937x more tokens than a single session. Avoid them for sequ=
+ential tasks, same-file edits, or work with many dependencies between steps=
+. For those, a single session or subagents are more effective and cheaper.<=
+/p>
+<blockquote local-id=3D"b94ac3ee-44b0-4065-bbfa-8bbf4e43c634">
+<p local-id=3D"f960167ab2d1"><strong>Tip:</strong> Always start with a sing=
+le session. If you find yourself context-switching between too many concern=
+s, try subagents first. Only reach for Agent Teams when you genuinely need =
+parallel execution with active coordination between workers.</p>
+</blockquote>
+<hr local-id=3D"7ac0e795-3c1b-438c-a7dc-02f4f6278e64">
+<h2 local-id=3D"15e0eac83af8" id=3D"ClaudeCodePracticalGuide-KeyboardShortc=
+uts&amp;SpecialSyntax">Keyboard Shortcuts &amp; Special Syntax</h2>
+<p local-id=3D"52f0fb762345">Beyond slash commands, Claude Code has several=
+ shortcuts and syntax conventions worth memorizing:</p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"bb=
+c7a36d-320e-4289-a1ae-69186381d898" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"26d0e54c-6c92-44d7-afcc-7cff283a7dda">
+<th data-local-id=3D"483ba424-bb84-40be-8043-5e84a0240406" class=3D"conflue=
+nceTh">
+<p local-id=3D"9ab6f7fe7545">Shortcut</p></th>
+<th data-local-id=3D"ac953025-319d-418f-8001-2e2a0cd26495" class=3D"conflue=
+nceTh">
+<p local-id=3D"8bd7084fa875">What It Does</p></th>
+</tr>
+<tr data-local-id=3D"e2aabdd6-3192-449b-bd38-3ed478ca626f">
+<td data-local-id=3D"0e2afe7a-d07b-47eb-adb8-0d60e0b2bf21" class=3D"conflue=
+nceTd">
+<p local-id=3D"c029a8367ce5"><code>@file/path</code></p></td>
+<td data-local-id=3D"190687b6-4791-4d6d-ab94-b1feda2fa9d4" class=3D"conflue=
+nceTd">
+<p local-id=3D"167b899cc339">Reference a specific file. Claude focuses on i=
+t. Example: <code>Review @src/components/Button.tsx for accessibility issue=
+s</code></p></td>
+</tr>
+<tr data-local-id=3D"33f43ca9-b297-4455-8e1b-018c896ccc4c">
+<td data-local-id=3D"8a36cb2c-9727-413d-9762-a95338d5debe" class=3D"conflue=
+nceTd">
+<p local-id=3D"99eda6267d67"><code>!command</code></p></td>
+<td data-local-id=3D"90a9f7b9-1022-4526-95b6-4874c9b06362" class=3D"conflue=
+nceTd">
+<p local-id=3D"1ff848367a06">Run a shell command directly and feed the outp=
+ut back to Claude. Example: <code>!npm test</code></p></td>
+</tr>
+<tr data-local-id=3D"c6a327ee-3a3e-43d8-9fab-634d3d6324aa">
+<td data-local-id=3D"67dee69f-b35f-4597-ad7d-40303ac4cf79" class=3D"conflue=
+nceTd">
+<p local-id=3D"bc5f7f5ab72c"><code># note</code></p></td>
+<td data-local-id=3D"d927fb26-8632-4942-913b-277fc1943ff5" class=3D"conflue=
+nceTd">
+<p local-id=3D"d3b912a33e62">Add a quick memory note to <code>CLAUDE.md</co=
+de> without opening it.</p></td>
+</tr>
+<tr data-local-id=3D"d09fdbf2-3b0d-4608-ab93-b70b6d8d6fd5">
+<td data-local-id=3D"f764cc42-e2a0-4411-bb91-25fcf5b2d6a8" class=3D"conflue=
+nceTd">
+<p local-id=3D"40f563b8be22"><code>Tab</code></p></td>
+<td data-local-id=3D"8404bfa2-01fc-445e-972d-71c2347ec999" class=3D"conflue=
+nceTd">
+<p local-id=3D"dadf1760062a">Toggle extended thinking display on/off.</p></=
+td>
+</tr>
+<tr data-local-id=3D"855aa9b4-071e-4807-bfba-e2370c7bd3f0">
+<td data-local-id=3D"1cf8cb0a-e9b8-4ef1-aa8d-32a40c2c9e4b" class=3D"conflue=
+nceTd">
+<p local-id=3D"4288ddbe4324"><code>Shift+Tab</code></p></td>
+<td data-local-id=3D"5035ee91-e1d3-4aea-a4a1-e07a1df81a48" class=3D"conflue=
+nceTd">
+<p local-id=3D"79c013dbb0f7">Toggle between input modes.</p></td>
+</tr>
+<tr data-local-id=3D"a11d268a-f969-40d9-97cc-de94be4e4efc">
+<td data-local-id=3D"c38c6e47-51e4-4cef-8aba-d385e26f2340" class=3D"conflue=
+nceTd">
+<p local-id=3D"645a64a4003f"><code>Esc Esc</code></p></td>
+<td data-local-id=3D"89a6f52c-47e0-4c0b-b1b2-298cdd8c3c9c" class=3D"conflue=
+nceTd">
+<p local-id=3D"3765a35bb3cc">Rewind to the last checkpoint. Use this the mo=
+ment Claude goes off track rather than trying to correct in circles.</p></t=
+d>
+</tr>
+<tr data-local-id=3D"2d5259fa-0b92-4926-970f-6251b622ff62">
+<td data-local-id=3D"5da0984f-3cd2-45da-a3f7-2e4b24d1d22b" class=3D"conflue=
+nceTd">
+<p local-id=3D"867f98723a80"><code>Ctrl+C</code></p></td>
+<td data-local-id=3D"092d9710-9b0b-461b-9689-d378a9ed1cff" class=3D"conflue=
+nceTd">
+<p local-id=3D"79b34491090d">Cancel the current operation.</p></td>
+</tr>
+<tr data-local-id=3D"1da04b4d-9d74-4a9e-8ef1-812112405b34">
+<td data-local-id=3D"7693ca86-044d-4141-b588-da09a203e6ad" class=3D"conflue=
+nceTd">
+<p local-id=3D"69aaf159c430"><code>Ctrl+R</code></p></td>
+<td data-local-id=3D"abc1c1a7-7555-4dd1-9068-34c3764138fa" class=3D"conflue=
+nceTd">
+<p local-id=3D"397c8314419c">Search conversation history.</p></td>
+</tr>
+<tr data-local-id=3D"255ae446-2d8c-488e-92a0-b4d3213b42a9">
+<td data-local-id=3D"efd16b92-f5bf-4e65-9c1f-f76ed9aca1a5" class=3D"conflue=
+nceTd">
+<p local-id=3D"653cce45a5ae"><code>Up Arrow</code></p></td>
+<td data-local-id=3D"4217fe28-5393-4f8d-9d85-db289f25b64d" class=3D"conflue=
+nceTd">
+<p local-id=3D"3024bf77ed40">Cycle through previous inputs.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr local-id=3D"5e4ce792-6bf4-4631-b19f-427f74a26d71">
+<h2 local-id=3D"240f012d6b30" id=3D"ClaudeCodePracticalGuide-DailyWorkflowP=
+atterns">Daily Workflow Patterns</h2>
+<h3 local-id=3D"5bec66bba4bc" id=3D"ClaudeCodePracticalGuide-StartingaNewFe=
+ature">Starting a New Feature</h3>
+<p local-id=3D"9f5f59f63be2">bash</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">clau=
+de                           # start a session
+/init                            # if first time in this project
+/plan                            # toggle plan mode for the approach
+"Build user auth with JWT..."    # describe the feature
+/plan                            # toggle off plan mode to start building
+/simplify                        # clean up before committing
+/diff                            # review all changes
+!git add -A &amp;&amp; git commit ...    # commit
+/clear                           # fresh context for next task</pre>
+</div>
+</div>
+<h3 local-id=3D"253a4d5dc3b3" id=3D"ClaudeCodePracticalGuide-LongDebuggingS=
+ession">Long Debugging Session</h3>
+<p local-id=3D"367d3f183c50">bash</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">"Thi=
+s endpoint returns 500..."   # describe the problem
+# ... Claude investigates ...
+/compact focus on the auth bug   # context getting long, compress
+# ... continue debugging ...
+/model opus                      # hit a tricky part, upgrade
+# ... Opus cracks it ...
+/model sonnet                    # solved, switch back</pre>
+</div>
+</div>
+<h3 local-id=3D"de6c5c35eee2" id=3D"ClaudeCodePracticalGuide-Codebase-WideR=
+efactor">Codebase-Wide Refactor</h3>
+<p local-id=3D"2b9046302f37">bash</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">/bat=
+ch replace all moment.js imports with dayjs
+# Claude shows a plan with 15 units, you approve
+# 15 agents work in parallel worktrees
+# Review the PRs they open</pre>
+</div>
+</div>
+<h3 local-id=3D"ed9687d892a4" id=3D"ClaudeCodePracticalGuide-ContinuingaPre=
+viousSession">Continuing a Previous Session</h3>
+<p local-id=3D"3125768bfe4f">bash</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">clau=
+de -c                        # resume last session
+claude -r "auth-refactor"        # resume a named session</pre>
+</div>
+</div>
+<hr local-id=3D"95f85f4c-81cb-4d6d-bad4-82a38f35daf4">
+<h2 local-id=3D"3b54ad854e13" id=3D"ClaudeCodePracticalGuide-QuickReference=
+Card">Quick Reference Card</h2>
+<h3 local-id=3D"426dfd6611e0" id=3D"ClaudeCodePracticalGuide-Installation&a=
+mp;Launch">Installation &amp; Launch</h3>
+<p local-id=3D"e14b152d944e">bash</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">npm =
+install -g @anthropic-ai/claude-code   # install
+claude                                     # interactive session
+claude "Fix the bug in auth"               # start with prompt
+claude -p "Analyze this code"              # one-shot, no session
+claude -c                                  # continue last session
+claude -r "session-name"                   # resume named session
+claude -w feature-branch                   # isolated git worktree</pre>
+</div>
+</div>
+<h3 local-id=3D"61d19de4fd05" id=3D"ClaudeCodePracticalGuide-Most-UsedComma=
+nds">Most-Used Commands</h3>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">/ini=
+t        generate CLAUDE.md for this project
+/clear       wipe context, fresh start
+/compact     compress context, keep working
+/model       switch models (sonnet / opus / haiku)
+/effort      set reasoning depth (low / medium / high)
+/plan        toggle step-by-step approval mode
+/diff        review all changes made this session
+/simplify    auto-fix code quality (3 parallel agents)
+/batch       codebase-wide changes (parallel worktree agents)
+/help        see all available commands</pre>
+</div>
+</div>
+<h3 local-id=3D"7804a1500177" id=3D"ClaudeCodePracticalGuide-CustomSkillsLo=
+cation">Custom Skills Location</h3>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: jscript; gutter: false; theme: Confluence" data-theme=3D"Confluence">.cla=
+ude/skills/name/SKILL.md     project (shared via git)
+~/.claude/skills/name/SKILL.md   personal (all projects)</pre>
+</div>
+</div>
+<h3 local-id=3D"be58e30508eb" id=3D"ClaudeCodePracticalGuide-KeyResources">=
+Key Resources</h3>
+<ul local-id=3D"8ba48f12-f3ef-4ca1-9bf9-aab1b6e1c0bd">
+<li local-id=3D"e7676cd7-d9b0-4d52-81c6-5a8f9f0fdacf">
+<p local-id=3D"25ad075ec496">Official Claude Code docs: <a class=3D"externa=
+l-link" data-card-appearance=3D"inline" href=3D"https://code.claude.com/doc=
+s" local-id=3D"661b859518c1" rel=3D"nofollow">https://code.claude.com/docs<=
+/a></p></li>
+<li local-id=3D"2a4aefe3-f04a-44b9-8701-370475c95a49">
+<p local-id=3D"6fb51a6c22ec">Skills documentation: <a class=3D"external-lin=
+k" data-card-appearance=3D"inline" href=3D"https://code.claude.com/docs/en/=
+skills" local-id=3D"52c2ea16b077" rel=3D"nofollow">https://code.claude.com/=
+docs/en/skills</a></p></li>
+<li local-id=3D"4a6b1364-9200-403e-aa14-1bd5cdd48b6f">
+<p local-id=3D"70de8057ca0f">Agent Teams docs: <a class=3D"external-link" d=
+ata-card-appearance=3D"inline" href=3D"https://code.claude.com/docs/en/agen=
+t-teams" local-id=3D"d39825d37139" rel=3D"nofollow">https://code.claude.com=
+/docs/en/agent-teams</a></p></li>
+<li local-id=3D"e27dd37d-29c3-44c3-9d38-f37bf30511be">
+<p local-id=3D"7c4b345612ed">Community skills &amp; plugins: <a class=3D"ex=
+ternal-link" data-card-appearance=3D"inline" href=3D"https://github.com/hes=
+reallyhim/awesome-claude-code" local-id=3D"8be588838905" rel=3D"nofollow">h=
+ttps://github.com/hesreallyhim/awesome-claude-code</a></p></li>
+</ul>
+    </div>
+</body>
+</html>
+------=_Part_22_1024943017.1778753486828--

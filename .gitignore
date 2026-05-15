@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# build directory
+build/
+
+# local dev env files
+envs-config.json
+env-config.json
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.project
+
+# other
+.DS_Store

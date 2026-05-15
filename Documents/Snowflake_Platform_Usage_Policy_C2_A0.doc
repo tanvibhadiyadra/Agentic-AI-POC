@@ -1,0 +1,605 @@
+Date: Wed, 6 May 2026 20:54:39 +0000 (UTC)
+Message-ID: <1484658703.31.1778100879441@1cd9262a5b33>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_30_2055694604.1778100879440"
+
+------=_Part_30_2055694604.1778100879440
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Snowflake Platform Usage Policy=C2=A0</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Snowflake Platform Usage Policy=C2=A0</h1>
+    <div class=3D"Section1">
+        <p><strong>Purpose :</strong>&nbsp;</p>
+<p>This Snowflake Platform Usage Policy outlines the appropriate use of the=
+ Snowflake platform within Invitation Homes. It is intended to ensure the e=
+fficient, secure, and ethical use of the platform, safeguarding company dat=
+a and optimizing cost and performance.&nbsp;&nbsp;</p>
+<p><strong>Scope :&nbsp;</strong>&nbsp;</p>
+<p>This policy applies to all employees, contractors, vendors, and other pe=
+rsonnel authorized to access and use the Snowflake platform as part of thei=
+r roles at Invitation Homes.&nbsp;</p>
+<h2 id=3D"SnowflakePlatformUsagePolicy-GuidelinesforSnowflakeUsage:"><stron=
+g>Guidelines for Snowflake Usage:</strong></h2>
+<ol start=3D"1">
+<li>
+<p><strong>Snowflake Platform Access Control :&nbsp;</strong>&nbsp;</p></li=
+>
+</ol>
+<ul>
+<li>
+<p>To get access of Snowflake platform, all users are expected to raise a S=
+erviceNow request and get it approved by their corresponding supervisors.&n=
+bsp;&nbsp;</p></li>
+<li>
+<p>All human users will use Single Sign On (SSO) to login into Snowflake ap=
+plication&nbsp;</p></li>
+<li>
+<p>For using Snowflake with other applications like DBT, Tableau etc., Depa=
+rtment / Application-level Service Accounts should be provided by correspon=
+ding department/team administrators.&nbsp;</p></li>
+</ul>
+<ol start=3D"2">
+<li>
+<p><strong>Database access&nbsp;</strong>:</p></li>
+</ol>
+<ul>
+<li>
+<p>All users by default are provided with &lt;ED, ANALYTICS, ENGG&gt; _PROD=
+_ROLE that gives read access to all production non-sensitive dataset.&nbsp;=
+&nbsp;</p></li>
+<li>
+<p>User=E2=80=99s default access will not provide privileges to use Analyti=
+cs Lab environment. Users should coordinate with AL Lab administrators =E2=
+=80=93 David Turner / Roberto Ross to get access on Lab databases.&nbsp;</p=
+></li>
+<li>
+<p>For access on DEV/QA environment to support Dev, UAT and System Integrat=
+ion testing, users should coordinate with Project leads to get access to AN=
+ALYTICS_DEV_ROLE or ED_DEV_ROLE roles.<code>&nbsp;</code><br>
+More info on the user access =E2=80=93 functional and business roles can be=
+ referred here: <a class=3D"external-link" href=3D"https://invh.sharepoint.=
+com/:w:/s/DataAnalytics/ERqAadHikdlNp0tEu4Wi3NIBSrMweBPrlkJr-jn-gGRhng?e=3D=
+MeXzfE" rel=3D"nofollow"><u>3_Data Access and Governance standards.docx</u>=
+</a>&nbsp;&nbsp;</p></li>
+</ul>
+<ol start=3D"3">
+<li>
+<p><strong>Query Limits&nbsp;</strong>&nbsp;</p></li>
+</ol>
+<p>It was identified earlier as part of the monitoring activities, a few un=
+attended, zombie queries which kept running for hours. To optimize and ensu=
+re fair usage of the Snowflake platform, the following query timeout limits=
+ have been implemented.&nbsp;</p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"60=
+6ee274-76fb-4622-a581-9fca274dff26" class=3D"confluenceTable">
+<tbody>
+<tr>
+<td data-highlight-colour=3D"#83cceb" class=3D"confluenceTd">
+<p>User Type&nbsp;</p></td>
+<td data-highlight-colour=3D"#83cceb" class=3D"confluenceTd">
+<p>Environment&nbsp;</p></td>
+<td data-highlight-colour=3D"#83cceb" class=3D"confluenceTd">
+<p>Query Time Out Limits&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"#ffffff" rowspan=3D"2" class=3D"confluenceTd">
+<p>ED - Individual users&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>Dev and QA&nbsp;&nbsp;&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>30 min&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>PROD&nbsp;&nbsp;&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>30 min&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"#ffffff" rowspan=3D"2" class=3D"confluenceTd">
+<p>Business / Analytics Lab- Individual Users&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>Dev and QA&nbsp;&nbsp;&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>30 min&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>PROD&nbsp;&nbsp;&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>30 min&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"#ffffff" rowspan=3D"3" class=3D"confluenceTd">
+<p>ED - Service Accounts&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>Dev&nbsp;&nbsp;&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>30 min&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>QA&nbsp;&nbsp;&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>2 hrs.&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>PROD&nbsp;&nbsp;&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>6 hrs.&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" rowspan=3D"2" class=3D"confluence=
+Td">
+<p>Analytics Lab - Service Accounts&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>Dev and QA&nbsp;&nbsp;&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>30 min&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>PROD&nbsp;&nbsp;&nbsp;</p></td>
+<td data-highlight-colour=3D"#ffffff" class=3D"confluenceTd">
+<p>2 hrs.&nbsp;</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol start=3D"4">
+<li>
+<p><strong>Integration with other applications&nbsp;&nbsp;</strong>&nbsp;</=
+p></li>
+</ol>
+<p>While connecting to Snowflake databases from other applications, users s=
+hould use only service accounts based on the preferred authentication setup=
+.&nbsp;</p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"2b=
+85b409-c088-4cca-b285-32012f1200c3" class=3D"confluenceTable">
+<tbody>
+<tr>
+<td data-highlight-colour=3D"#dae9f7" class=3D"confluenceTd">
+<p><strong>Tools</strong>&nbsp;</p></td>
+<td data-highlight-colour=3D"#dae9f7" class=3D"confluenceTd">
+<p><strong>Preferred authentication setup</strong>&nbsp;</p></td>
+<td data-highlight-colour=3D"#dae9f7" class=3D"confluenceTd">
+<p><strong>Remarks</strong>&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>DBT&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Key-pair authentication&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Atlan&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Key-pair authentication&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Airflow&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Key-pair authentication&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>TCRM&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Native password-based authentication&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Glue&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Key-pair authentication&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>&nbsp;</p></td>
+</tr>
+<tr>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Tableau&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>Native password-based authentication&nbsp;</p></td>
+<td data-highlight-colour=3D"transparent" class=3D"confluenceTd">
+<p>The current Tableau version has no support for Key-pair auth.&nbsp;</p><=
+/td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol start=3D"5">
+<li>
+<p><strong>Dynamic Tables&nbsp;</strong>&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>For any data processing requirements, ED guidance is to not use dynamic =
+tables but leverage data team to build DBT pipelines and get it integrated =
+with Airflow for centralized orchestration, logging and monitoring framewor=
+k.&nbsp;</p></li>
+<li>
+<p>For any existing Dynamic tables in lower environment, recommended settin=
+g is to keep the data refresh schedule mode to manual and refresh data as p=
+er need basis.&nbsp;</p></li>
+</ul>
+<ol start=3D"6">
+<li>
+<p><strong>New Databases and Schemas in non-Production environment&nbsp;&nb=
+sp;</strong>&nbsp;</p></li>
+</ol>
+<p>Individual users will not have permission to create databases and schema=
+s in DEV and QA environments. The requestor must create a PR, which will be=
+ reviewed and approved by the DCS team. Once approved, the team will run th=
+e utility to automatically create the database and schemas in the developme=
+nt, QA &amp; PROD environments.</p>
+<ol start=3D"7">
+<li>
+<p><strong>DML changes in Prod&nbsp;</strong>&nbsp;</p></li>
+</ol>
+<p>All DML changes in Prod should be initiated by creating a Data Change Re=
+quest (DCR) in ServiceNow portal. All DML changes should be reviewed and ap=
+proved before execution. In some exceptional cases, approval can happen lat=
+er but within the next 2 business days.&nbsp;</p>
+<p><a class=3D"external-link" data-card-appearance=3D"inline" href=3D"https=
+://github.com/invitation-homes/snowflake-management/tree/main/dml_changes" =
+rel=3D"nofollow">https://github.com/invitation-homes/snowflake-management/t=
+ree/main/dml_changes</a> &nbsp;</p>
+<ul>
+<li>
+<p>DML scripts should be created in respective target folders within the dm=
+l_changes folder : dev, qa, prod&nbsp;</p></li>
+<li>
+<p>Scripts in these folders are executed in corresponding environments only=
+.&nbsp; <code>&nbsp;</code><br>
+Example: <a class=3D"external-link" data-card-appearance=3D"inline" href=3D=
+"https://github.com/invitation-homes/snowflake-management/pull/28" rel=3D"n=
+ofollow">https://github.com/invitation-homes/snowflake-management/pull/28</=
+a> &nbsp;<br><em>This PR executes the DML script on PROD only</em></p></li>
+</ul>
+<ol start=3D"8">
+<li>
+<p><strong>Copying data from Prod to lower environment</strong>&nbsp;</p></=
+li>
+</ol>
+<p>To refresh lower environments with Production data (typically needed for=
+ UAT prep and dev activities), ED teams should use Custom data cloning util=
+ity that clones table from production to lower environment using zero copy =
+clone feature.&nbsp;</p>
+<ul>
+<li>
+<p>User can execute this stored proc: PROD_SECURITY.SNF_MANAGEMENT.ADHOC_DM=
+L_CHANGELOG, pass the source and target details along with usage_role&nbsp;=
+</p></li>
+</ul>
+<ol start=3D"9">
+<li>
+<p><strong>Sensitive Data</strong>&nbsp;</p></li>
+</ol>
+<p>All sensitive datasets, such as Payroll, Compensation, and PII, should b=
+e protected using Snowflake's data masking policies. Example: PLAID Data ma=
+sking policy&nbsp;</p>
+<ol start=3D"10">
+<li>
+<p><strong>Data Backup and Recoverability</strong>&nbsp;</p></li>
+</ol>
+<ul>
+<li>
+<p>Snowflake's Time Travel feature should be leveraged to facilitate the re=
+covery of historical data and support analytical requirements.&nbsp;</p></l=
+i>
+<li>
+<p>The default Time Travel retention period is set to 30 days in Production=
+ for all applicable tables, schemas, and databases except for few very larg=
+e tables that are set for 14 days.&nbsp;</p></li>
+<li>
+<p>Time Travel for Snowflake EDW should be set to 90 days&nbsp;</p></li>
+<li>
+<p>Adjustments to the retention period can be made based on business needs =
+but cannot exceed the maximum allowable limit of 90 days for Enterprise Edi=
+tion accounts.&nbsp;</p></li>
+<li>
+<p>Retention period for Dev is set to 2 days and QA is 7 days.&nbsp;</p></l=
+i>
+</ul>
+<ol start=3D"11">
+<li>
+<p><strong>Analytics Lab:</strong></p></li>
+</ol>
+<ul>
+<li>
+<p>Analytics Lab environment contains two databases =E2=80=93 DEV_AL and PR=
+OD_AL that allows business users to experiment, develop, and test data scie=
+nce models in an isolated space with no dependency on technology teams.&nbs=
+p;&nbsp;</p></li>
+<li>
+<p>Analytics Lab users can create new cross-database objects, such as views=
+, utilizing objects from Analytics lab, Production datasets or both.&nbsp;<=
+/p></li>
+<li>
+<p>Analytics Lab databases will not be accessible to ED Technology team mem=
+bers.&nbsp;</p></li>
+<li>
+<p>AL Admin have the ownership of maintaining, managing and governing all A=
+L databases and assets.</p>
+<ul>
+<li>
+<p>For example, assigning read-only access to other roles or users.</p></li=
+>
+<li>
+<p>Tables, views, schema usage, usage on functions and stored procedures, s=
+tages are given future access to appropriate roles</p>
+<ul>
+<li>
+<p>DEV_AL_ROLE will be able to read all forementioned assets in DEV_AL</p><=
+/li>
+<li>
+<p>PROD_AL_R_ROLE will be able to read assets in PROD_AL</p></li>
+<li>
+<p>PROD_AL_RW_ROLE will be able to read, write assets in PROD_AL<br>
+(Replace this with a table)</p></li>
+</ul></li>
+<li>
+<p>By default, no other users or roles will have access to the assets unles=
+s granted explicitly by the AL admin or the asset owner.</p></li>
+</ul></li>
+<li>
+<p>ED isn't responsible for any data refresh , pipelines, data availability=
+ in AL zones - except the roles, access, warehouse management and any featu=
+re enablement&nbsp;</p></li>
+<li>
+<p>ED doesn=E2=80=99t regulate Snowflake usage, credits in AL zones, other =
+than notifying or alerting AL admins in case of exceeded credit utilization=
+.</p></li>
+<li>
+<p>By default, any new dataset from new sources that=E2=80=99s considered t=
+o have business value would be ingested to regular datalake zones, followin=
+g the standards ingestion process and deployments - unless specifically req=
+uested by business to make the data available in AL.</p></li>
+</ul>
+<ul>
+<li>
+<p>BI OPS or DS team would take the call when data is considered matured en=
+ough to be productionized to regular data lake zones. Data existing in AL z=
+ones until before migration can be moved to regular zones with DML scripts =
+deployed via data snowflake management repo.</p></li>
+<li>
+<p>Data availability in AL is only approved by Garrett.&nbsp;</p></li>
+</ul>
+    </div>
+</body>
+</html>
+------=_Part_30_2055694604.1778100879440--

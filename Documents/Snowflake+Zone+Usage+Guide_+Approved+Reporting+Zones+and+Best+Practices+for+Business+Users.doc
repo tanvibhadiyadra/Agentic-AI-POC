@@ -1,0 +1,696 @@
+Date: Wed, 13 May 2026 18:35:13 +0000 (UTC)
+Message-ID: <203166439.45.1778697313792@745a65a6960f>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_44_75574416.1778697313791"
+
+------=_Part_44_75574416.1778697313791
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Snowflake Zone Usage Guide: Approved Reporting Zones and Best Pr=
+actices for Business Users</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Snowflake Zone Usage Guide: Approved Reporting Zones and Best Pract=
+ices for Business Users</h1>
+    <div class=3D"Section1">
+        <h1 local-id=3D"7825ad424634" id=3D"SnowflakeZoneUsageGuide:Approve=
+dReportingZonesandBestPracticesforBusinessUsers-SnowflakeZoneUsageGuide">Sn=
+owflake Zone Usage Guide</h1>
+<p local-id=3D"314ae13038a2"><strong>Modified Medallion Architecture =E2=80=
+=93 Business User Education</strong></p>
+<hr local-id=3D"d5675b0f-8664-4dbe-b751-79417cd14ab9">
+<h1 local-id=3D"c20a48cbfb18" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-PurposeofThisPage">Purpose of This =
+Page</h1>
+<p local-id=3D"ac340fe7611f">This page explains:</p>
+<ul local-id=3D"bb49e221-2d4c-4896-bf51-25f6d9962886">
+<li local-id=3D"68373262-969b-4480-a76f-07b706ce29f2">
+<p local-id=3D"92f67c1e7349">How our Snowflake modified medallion architect=
+ure is structured</p></li>
+<li local-id=3D"5f88d759-844d-4282-8a89-a6ca4608215a">
+<p local-id=3D"8d6a21d6f123">Which zones are approved for reporting and ana=
+lytics</p></li>
+<li local-id=3D"628dcf45-d82f-40fc-9341-0c0bc4f0110e">
+<p local-id=3D"b06249bc251d">Why Tableau dashboards and SQL queries must us=
+e the Curated zone</p></li>
+<li local-id=3D"1cee5966-690a-4deb-a8a9-405747e71e8a">
+<p local-id=3D"b4ca3272cd96">What actions are required if you are using Raw=
+, Raw Clean, or Transform zones</p></li>
+</ul>
+<p local-id=3D"80e0d85de164">If you build Tableau reports, Power BI dashboa=
+rds, extracts, or write SQL queries in Snowflake =E2=80=94 this applies to =
+you.</p>
+<hr local-id=3D"f92bb50a-0ddc-4b08-9902-ad207afce9cd">
+<h1 local-id=3D"b97521771005" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-WhyThisMatters">Why This Matters</h=
+1>
+<p local-id=3D"d2f7f4e00304">We have identified dashboards and SQL queries =
+built directly on:</p>
+<ul local-id=3D"e9ddfe41-5c98-47f0-9e99-6ca6a951e7d5">
+<li local-id=3D"fb55479d-4436-49c4-897d-eb5c5f0930f1">
+<p local-id=3D"81ab818be53a">Raw (RZ)</p></li>
+<li local-id=3D"e66876c9-bd9a-4b5e-a75d-d879f20bf568">
+<p local-id=3D"d8f5b9894330">Raw Clean (RCZ)</p></li>
+<li local-id=3D"dd8aa814-c487-4cb9-ae44-5421a35064ca">
+<p local-id=3D"90ccab4a129c">Transform (TZ)</p></li>
+</ul>
+<p local-id=3D"7427ba229c24">While these zones are essential parts of the d=
+ata pipeline, they are <strong>not all intended for production reporting</s=
+trong>.</p>
+<p local-id=3D"0a3ab66dddfa">Using the wrong zone can result in:</p>
+<ul local-id=3D"97a04e44-567e-4c6b-9d14-66a0d9749418">
+<li local-id=3D"44155f76-e836-4295-bd90-aa1ec05f6127">
+<p local-id=3D"d03b0749859c">Inconsistent metrics across teams</p></li>
+<li local-id=3D"ec73e0f2-55cd-4f86-92c9-ffda40981e65">
+<p local-id=3D"95811bc5a658">Breaking dashboards when schemas change</p></l=
+i>
+<li local-id=3D"f2573107-1f52-4658-b14d-fac3cd7e444f">
+<p local-id=3D"cf592c2e7283">Conflicting KPI definitions</p></li>
+<li local-id=3D"a26998c2-d1a1-4ab5-8802-57bf75d7bb2a">
+<p local-id=3D"f24297df2783">Performance degradation</p></li>
+<li local-id=3D"8a5d9386-b5c2-4852-8847-f760a4c2ef27">
+<p local-id=3D"07c1bf862323">Unsupported production issues</p></li>
+</ul>
+<p local-id=3D"2f29b3f4f251">To protect data integrity and ensure consisten=
+t reporting, all production analytics must follow the zone usage standards =
+outlined below.</p>
+<hr local-id=3D"597db655-8dfd-40f3-85ca-78cbd0bf6335">
+<h1 local-id=3D"87125592e0d5" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-OurSnowflakeDataArchitecture">Our S=
+nowflake Data Architecture</h1>
+<p local-id=3D"473977fe63f6">Our Snowflake environment follows a <strong>mo=
+dified medallion architecture</strong> with four zones:</p>
+<h2 local-id=3D"a2766540755f" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-1.RawZone(RZ)">1. Raw Zone (RZ)</h2=
+>
+<p local-id=3D"a1c65056addb"><strong>Purpose:</strong></p>
+<ul local-id=3D"e64b6a4b-1282-4a08-9a47-f66ae1a7726f">
+<li local-id=3D"345c8c08-16e6-41b5-a15e-622292f216f5">
+<p local-id=3D"37f0603ad2f9">Direct ingestion from source systems</p></li>
+<li local-id=3D"e189d72f-25e4-4a49-a01c-057e552697a9">
+<p local-id=3D"6c03c41094ea">Full fidelity with system of record</p></li>
+<li local-id=3D"b7020915-ed2c-4304-ba7e-d1fb77b23156">
+<p local-id=3D"566e7291440d">Audit and reconciliation</p></li>
+</ul>
+<p local-id=3D"f2de0bfa7bef"><strong>Characteristics:</strong></p>
+<ul local-id=3D"28a8e5ae-ccb0-40d7-82d4-bbdda42da805">
+<li local-id=3D"b39665d1-b8d2-4099-9af6-5a0f1d3384a5">
+<p local-id=3D"9608636050e4">No transformations</p></li>
+<li local-id=3D"540a9032-65e5-4f51-b56a-5e9f4861a97f">
+<p local-id=3D"efcdad149c7a">No business logic</p></li>
+<li local-id=3D"bb2dc4ca-acf9-448f-8ac2-14f1c3f01f38">
+<p local-id=3D"fefab2f9c6f2">Schema may change</p></li>
+<li local-id=3D"d51280bf-7c61-44e8-8bbe-57c1eadc9b6d">
+<p local-id=3D"05859691afb4">Not performance-optimized</p></li>
+</ul>
+<p local-id=3D"e596c61e8667"><strong>Reporting Status:</strong> =E2=9D=8C N=
+ot approved for reporting</p>
+<hr local-id=3D"16dc1110-d944-482b-8cad-01a68c2fb6c1">
+<h2 local-id=3D"c406552a6446" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-2.RawCleanZone(RCZ)">2. Raw Clean Z=
+one (RCZ)</h2>
+<p local-id=3D"31d67bd2c1b0"><strong>Purpose:</strong></p>
+<ul local-id=3D"fc0d2907-e917-43bd-9b8f-e841002bc9af">
+<li local-id=3D"0cc6478c-a4ba-47c6-a204-5abd17d38920">
+<p local-id=3D"0571b3ff201a">Source-aligned data with basic validation</p><=
+/li>
+<li local-id=3D"90385b72-de38-4962-9712-1a249f435d8b">
+<p local-id=3D"31d08cc60dac">Standardized naming conventions</p></li>
+<li local-id=3D"275d2006-d9a6-4e80-8df5-40897e08f861">
+<p local-id=3D"a9b883304c2f">Minor data quality improvements</p></li>
+</ul>
+<p local-id=3D"3060bbffbe68"><strong>Characteristics:</strong></p>
+<ul local-id=3D"402e8359-18aa-41d9-80f6-2704cb73bb9c">
+<li local-id=3D"78e85b4f-9ce5-4f1a-ae83-a23edec679c0">
+<p local-id=3D"e2095c6abf24">Still source-centric</p></li>
+<li local-id=3D"db5301dc-74c9-40b7-87a0-f738583b26bb">
+<p local-id=3D"5b368535ac48">Minimal business logic</p></li>
+<li local-id=3D"3b0f795a-20bd-42d6-a93b-45dc4f46aefe">
+<p local-id=3D"cb8899bafd44">Designed for exploration</p></li>
+</ul>
+<p local-id=3D"e61b7f4e8742"><strong>Reporting Status:</strong><br>
+=E2=9A=A0=EF=B8=8F Limited use</p>
+<ul local-id=3D"869c059f-604d-46e1-bd3e-a4e72e8ad9a1">
+<li local-id=3D"c79606ea-e5a1-4800-92ef-6458690c41ea">
+<p local-id=3D"1856da44f9c7">Approved for detailed, source-centric analysis=
+</p></li>
+<li local-id=3D"a2e57fc1-4746-4554-8c3d-0722bf793715">
+<p local-id=3D"4c76080acf0a">May be used temporarily if no curated equivale=
+nt exists</p></li>
+<li local-id=3D"9886d521-d742-41be-bef7-c8ac34304df7">
+<p local-id=3D"09561438fe83">Not preferred for executive or KPI reporting</=
+p></li>
+</ul>
+<hr local-id=3D"50a1e07e-69cd-4c46-a8b5-9ef4596e7cec">
+<h2 local-id=3D"fd075d7e564d" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-3.TransformZone(TZ)">3. Transform Z=
+one (TZ)</h2>
+<p local-id=3D"b118bb64893b"><strong>Purpose:</strong></p>
+<ul local-id=3D"886f4c5a-f2b0-4b17-8baf-b4d2da015c40">
+<li local-id=3D"cfbd9a71-67a7-49bc-890a-99aff94abdef">
+<p local-id=3D"5f022e56bbc4">Work-in-progress transformation layer</p></li>
+<li local-id=3D"f2c68b26-cbea-4b0d-80a1-716db0bc6c4e">
+<p local-id=3D"2d9ae9e24ee6">Business logic applied</p></li>
+<li local-id=3D"d4b8df1c-dcc7-4ca7-8e9b-8ad6e85e662a">
+<p local-id=3D"43abe5f22305">Joins and aggregations created</p></li>
+<li local-id=3D"a64d2640-8472-467d-9d76-dc758be9d8c3">
+<p local-id=3D"1ff5f79d0160">Fact and dimension modeling</p></li>
+</ul>
+<p local-id=3D"81f1cc8031ee"><strong>Characteristics:</strong></p>
+<ul local-id=3D"7864c0ee-9220-4c86-a0a9-ebd5ea96d952">
+<li local-id=3D"ead452fc-80bd-4e02-87d2-ec568ba9e73b">
+<p local-id=3D"e6cdf913e181">Under active development</p></li>
+<li local-id=3D"58f2fc13-5a4c-45e5-9c58-bbece33511d9">
+<p local-id=3D"5c027b01c49b">Logic may change</p></li>
+<li local-id=3D"ab5d1bbe-156a-4e16-ac3b-c869ccc89d1f">
+<p local-id=3D"93c740a521df">Not guaranteed stable</p></li>
+</ul>
+<p local-id=3D"da98d118b6af"><strong>Reporting Status:</strong> =E2=9D=8C N=
+ot approved for production reporting</p>
+<hr local-id=3D"f73c6119-f23f-4cd7-9587-0c1e0018ff12">
+<h2 local-id=3D"ecbd06b56e14" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-4.CuratedZone(CZ)=E2=80=93TheConsum=
+ptionLayer">4. Curated Zone (CZ) =E2=80=93 The Consumption Layer</h2>
+<p local-id=3D"cd8b8bc01a63"><strong>Purpose:</strong></p>
+<ul local-id=3D"e99594d1-0f30-4534-a1d6-db2fa86096a9">
+<li local-id=3D"bfb7d5ee-ad9e-4561-87df-f40e10df0324">
+<p local-id=3D"cc446abc3ee8">Enterprise-certified datasets</p></li>
+<li local-id=3D"d52e2074-4fec-4d36-a55e-9131dfe8952f">
+<p local-id=3D"784657723e70">Governed and standardized metrics</p></li>
+<li local-id=3D"b251942c-5e83-4f74-afa2-54f9971919d3">
+<p local-id=3D"cf6a845ada18">Optimized for reporting and BI tools</p></li>
+</ul>
+<p local-id=3D"edc3d4834e39"><strong>Characteristics:</strong></p>
+<ul local-id=3D"b8fc17c2-a1fd-4b9c-af03-545c8ebf4f7e">
+<li local-id=3D"0705fa66-8d46-4ef7-aff5-202ef7b3172d">
+<p local-id=3D"56cd64267afd">Business-approved definitions</p></li>
+<li local-id=3D"57e6b793-7a85-4a1d-bd46-fd3cf30196ea">
+<p local-id=3D"efb79cc88a98">Performance-tuned</p></li>
+<li local-id=3D"17235b5d-0d67-46ae-876b-0c1e907e032b">
+<p local-id=3D"fc64fa3b2904">Stable schema</p></li>
+<li local-id=3D"c89819d3-899c-41b8-ac19-b95806599933">
+<p local-id=3D"7e88e50e98e0">Documented and supported</p></li>
+</ul>
+<p local-id=3D"2c3a251de970"><strong>Reporting Status:</strong> =E2=9C=85 A=
+pproved and Required for production dashboards</p>
+<p local-id=3D"e560249cb064">This is our <strong>Single Source of Truth</st=
+rong>.</p>
+<hr local-id=3D"42758d64-74a1-4000-af1f-12a6c6974b67">
+<h1 local-id=3D"89636469f86c" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-ApprovedZoneUsagePolicy(ForBusiness=
+Users)">Approved Zone Usage Policy (For Business Users)</h1>
+<h2 local-id=3D"b9879e9ced73" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-=E2=9C=85YouSHOULDuse:">=E2=9C=85 Y=
+ou SHOULD use:</h2>
+<h3 local-id=3D"296efe94a4d6" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-CuratedZone(DefaultChoice)">Curated=
+ Zone (Default Choice)</h3>
+<p local-id=3D"46128208daf5">Use this for:</p>
+<ul local-id=3D"017012a3-7df7-4d50-988a-d8c1a1b03cb2">
+<li local-id=3D"99263100-92a8-4ba7-8365-08097d82ee11">
+<p local-id=3D"e669248d19f7">Tableau dashboards</p></li>
+<li local-id=3D"95c946c9-9273-4158-b339-27a8da3da8b7">
+<p local-id=3D"84be4379b9d6">Executive reporting</p></li>
+<li local-id=3D"7c753c9b-312e-4812-8024-f2d4313c5634">
+<p local-id=3D"5bed176763a2">KPI tracking</p></li>
+<li local-id=3D"4c8d4ceb-df51-4f74-a28a-bc8da58e09df">
+<p local-id=3D"377d0e67e6fe">Scheduled extracts</p></li>
+<li local-id=3D"f5a7319d-70f5-4b53-8560-ae593f644ac8">
+<p local-id=3D"47544010e9d8">Operational reports</p></li>
+<li local-id=3D"7739a6ec-9fb6-43d6-84ab-e8940ec3d3e4">
+<p local-id=3D"89b63700f83b">Regulatory reports</p></li>
+</ul>
+<h3 local-id=3D"0d9aab4399a0" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-RawCleanZone(LimitedUse)">Raw Clean=
+ Zone (Limited Use)</h3>
+<p local-id=3D"893fa4503d23">Use only when:</p>
+<ul local-id=3D"6c9b824d-2106-43af-988c-9245e5063dfe">
+<li local-id=3D"9c6e57e2-83f5-427b-be95-2c31225e8f7e">
+<p local-id=3D"81a09e672765">You need highly granular source-level data</p>=
+</li>
+<li local-id=3D"deb66b66-b73e-47c7-bce8-c07c878fd28f">
+<p local-id=3D"6e9a6fea28ae">No curated dataset exists</p></li>
+<li local-id=3D"1e62899c-fde7-4f6e-b35f-1ebc7035d07b">
+<p local-id=3D"b99c5bb1543c">You are performing exploratory analysis</p></l=
+i>
+</ul>
+<p local-id=3D"d230c77210b5">If you intend to productionize RCZ content, co=
+nsult Data Engineering first.</p>
+<hr local-id=3D"acf07ea8-f7f2-41c7-b204-fee9ffc22e85">
+<h2 local-id=3D"54af952cc6e1" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-=E2=9D=8CYouSHOULDNOTuse:">=E2=9D=
+=8C You SHOULD NOT use:</h2>
+<h3 local-id=3D"3a3e764e70da" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-RawZone">Raw Zone</h3>
+<ul local-id=3D"9dfbc235-9447-4a22-9370-7ed670010d9d">
+<li local-id=3D"d2530509-f3c8-4cc1-9b13-3565cdc92d70">
+<p local-id=3D"68a697a9a6ab">Not supported for dashboards</p></li>
+<li local-id=3D"32977bc9-7d28-469e-8371-967d10115712">
+<p local-id=3D"745f914c683f">May break without notice</p></li>
+<li local-id=3D"009076c7-bf55-4280-b97e-49c077f1ad51">
+<p local-id=3D"f4fdd3cb9ca4">No business logic applied</p></li>
+</ul>
+<h3 local-id=3D"40630eecf641" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-TransformZone">Transform Zone</h3>
+<ul local-id=3D"bbeefb32-e464-43ab-808b-989176a3fc80">
+<li local-id=3D"0d5e910f-387f-4162-bff6-c58d8afaa5db">
+<p local-id=3D"f167b84c7574">Not stable</p></li>
+<li local-id=3D"a8898433-7605-4104-8f9c-a0f1261b423a">
+<p local-id=3D"a0d3da5b67be">Subject to change</p></li>
+<li local-id=3D"2816dedf-6681-45ba-af03-e25b50d5bfcb">
+<p local-id=3D"ef337489b7e1">Not certified</p></li>
+<li local-id=3D"a5af8fbc-1ac2-49b3-8454-b33bca1e507f">
+<p local-id=3D"6aeb30b70403">Not supported for production issues</p></li>
+</ul>
+<p local-id=3D"3b5d7da38a23">Any new production content built on RZ or TZ w=
+ill be considered non-compliant.</p>
+<hr local-id=3D"86f878ca-68be-4a87-8d31-f2b7feba3a06">
+<h1 local-id=3D"e22b870e15b2" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-WhyCuratedZoneIsRequiredforProducti=
+on">Why Curated Zone Is Required for Production</h1>
+<h2 local-id=3D"c95b76c7b564" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-1.MetricConsistency">1. Metric Cons=
+istency</h2>
+<p local-id=3D"4d9ca85f2841">Without CZ:</p>
+<ul local-id=3D"d3bd053d-06d6-4be1-9f8f-8c7c456d5bad">
+<li local-id=3D"be7d78ea-16d7-4fee-aab0-439bc4b365d9">
+<p local-id=3D"5f96466f6f42">Teams recreate logic differently</p></li>
+<li local-id=3D"f00f0017-7818-48df-b140-d627aa4c419f">
+<p local-id=3D"e39ed5146829">KPIs vary between dashboards</p></li>
+<li local-id=3D"044e04c6-e82f-424b-98bf-6d1db368c335">
+<p local-id=3D"cc463e4caff9">Leadership sees conflicting numbers</p></li>
+</ul>
+<p local-id=3D"845b3d583233">CZ centralizes metric definitions.</p>
+<hr local-id=3D"3d10678d-efa2-4334-9990-1238405f351a">
+<h2 local-id=3D"4a3c2ee57c14" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-2.Stability&amp;Support">2. Stabili=
+ty &amp; Support</h2>
+<p local-id=3D"48aa99797505">RZ and TZ:</p>
+<ul local-id=3D"52f3bace-c261-433b-9058-78bd15d8fdfb">
+<li local-id=3D"befb17e9-7ff3-4e74-8f48-3716522e16cd">
+<p local-id=3D"347aad4f09b7">Can change without notice</p></li>
+<li local-id=3D"7b7f062c-191e-4420-8983-fa49746e1275">
+<p local-id=3D"5cb3f27b9ff5">May contain incomplete logic</p></li>
+</ul>
+<p local-id=3D"5951e7631e91">CZ:</p>
+<ul local-id=3D"e6a82824-f70d-42a1-8681-16a8c816f50d">
+<li local-id=3D"e0715e46-a5ce-4db7-98e2-bcf3bacc9fc5">
+<p local-id=3D"3868f76249b7">Change-controlled</p></li>
+<li local-id=3D"672ef531-ac26-46ae-8cc8-d3dad96a67cb">
+<p local-id=3D"5ec08e7342aa">Tested</p></li>
+<li local-id=3D"5122a392-5046-4f6a-aea0-28a59d6d93a1">
+<p local-id=3D"fac5802d69bc">Documented</p></li>
+<li local-id=3D"5183440e-0ba8-4296-87c9-f7925503288c">
+<p local-id=3D"ebe44f1e0aba">Supported by Data Engineering</p></li>
+</ul>
+<p local-id=3D"d46748480a4a">If a CZ dashboard breaks, it is supported.<br>
+If a TZ dashboard breaks, it is not guaranteed support.</p>
+<hr local-id=3D"eebee9ea-f5b9-4d2c-b8d0-86f4e8329c46">
+<h2 local-id=3D"c39f85973f76" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-3.PerformanceOptimization">3. Perfo=
+rmance Optimization</h2>
+<p local-id=3D"916fa05c763f">Curated tables are:</p>
+<ul local-id=3D"e4ec6588-032a-4da8-a71c-d05b71bd25ad">
+<li local-id=3D"1352b521-19b3-42f5-a9cd-b246708bce65">
+<p local-id=3D"712b139a58dd">Clustered appropriately</p></li>
+<li local-id=3D"5e8d15e4-a212-4a67-899f-a7b6e3365af0">
+<p local-id=3D"e6d6c8a5cde9">Designed for BI query patterns</p></li>
+<li local-id=3D"15afee56-6cb6-4bdf-a1d5-7b443ca6da3f">
+<p local-id=3D"9e761fccc05d">Resource-optimized</p></li>
+</ul>
+<p local-id=3D"eeb804a0cbf2">Raw and Transform zones are not.</p>
+<hr local-id=3D"840bc8b0-c811-4025-be06-4062becefc59">
+<h2 local-id=3D"f334b66a28fb" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-4.ReducedRisk">4. Reduced Risk</h2>
+<p local-id=3D"059c422f2b3f">Using non-approved zones introduces:</p>
+<ul local-id=3D"63cdfa57-6167-46e2-85d1-6568c3b1e742">
+<li local-id=3D"4aa24287-eb3d-42b1-bf07-dd014c0a9694">
+<p local-id=3D"1dd4096b5ac5">Operational risk</p></li>
+<li local-id=3D"fc0dcae2-43f9-433a-90d0-e4b9aeca44d3">
+<p local-id=3D"ed90c6523db7">Audit concerns</p></li>
+<li local-id=3D"f554a17b-1ddd-405a-8aee-683f8660296c">
+<p local-id=3D"9b49298d7652">Regulatory exposure</p></li>
+<li local-id=3D"f783ff90-92ce-481e-b12b-6aa90c51f701">
+<p local-id=3D"c2e90e7d5e07">Decision-making risk</p></li>
+</ul>
+<p local-id=3D"ba1f8c02e47b">CZ mitigates these issues.</p>
+<hr local-id=3D"cec7d20d-fb6d-4fe2-9ac6-9520cddff5c6">
+<h1 local-id=3D"13fdfba14fbe" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-WhatIfMyDashboardUsesRaworTransform=
+?">What If My Dashboard Uses Raw or Transform?</h1>
+<p local-id=3D"c15449da9cda">If you currently have production content built=
+ on:</p>
+<ul local-id=3D"b13a04f9-fd54-45f4-a9a4-52da5b6bc75d">
+<li local-id=3D"ed9ae13d-6b7a-42c1-9f55-6d30f9eec6c0">
+<p local-id=3D"3ceb2ff75564">Raw (RZ)</p></li>
+<li local-id=3D"317eea35-5c03-4612-8762-9605d4e1bbd1">
+<p local-id=3D"b0e00b065fe6">Transform (TZ)</p></li>
+<li local-id=3D"d2719652-cab7-4f20-90f7-37e90a3b81af">
+<p local-id=3D"a9b79f8b9a37">Raw Clean (RCZ) without approval</p></li>
+</ul>
+<p local-id=3D"9f5c40f9048f">You should:</p>
+<ol start=3D"1" local-id=3D"5f3d0262-e062-408f-bfa5-b684fdff4a21">
+<li local-id=3D"1399f4e4-cd06-4850-bdee-a8cd7885e1b9">
+<p local-id=3D"16ee42eefaeb">Identify the data source in Tableau or SQL</p>=
+</li>
+<li local-id=3D"82659a08-2d77-4990-b6e8-6751913bb6d4">
+<p local-id=3D"cecea9d2bc64">Check if a Curated equivalent exists</p></li>
+<li local-id=3D"f50c5bc9-becf-44a9-8a59-77b8b79baf9c">
+<p local-id=3D"704a73b73549">Submit a request for migration support if need=
+ed</p></li>
+<li local-id=3D"a5ab8509-fcf3-4701-9013-fe09515e6f73">
+<p local-id=3D"fde6a301af7d">Transition production dashboards to CZ</p></li=
+>
+</ol>
+<p local-id=3D"24637a5beb6e">The Data Governance and Analytics Engineering =
+teams will support remediation.</p>
+<hr local-id=3D"90112650-d42d-4e14-8b9a-53ba710a545b">
+<h1 local-id=3D"c82c82331ad6" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-HowtoChoosetheRightZone">How to Cho=
+ose the Right Zone</h1>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"df=
+8aee74-9a29-4f33-ad69-70baf773dda9" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"857033fa-65a8-48a1-80f5-c98fbc9fd12c">
+<th data-local-id=3D"9459faa9-eedf-46c2-85e1-b561e1270240" class=3D"conflue=
+nceTh">
+<p local-id=3D"23a5748e17ac">Use Case</p></th>
+<th data-local-id=3D"68db56e8-9efb-4e8d-9177-e9c55157cb18" class=3D"conflue=
+nceTh">
+<p local-id=3D"a8628851ce44">Recommended Zone</p></th>
+</tr>
+<tr data-local-id=3D"5cb3cda7-7e6f-4f58-aaa9-0e8215ab516b">
+<td data-local-id=3D"9fdecba8-e43d-45e9-85cf-6bd42435e5c5" class=3D"conflue=
+nceTd">
+<p local-id=3D"cd9551f56673">Exploring new source data</p></td>
+<td data-local-id=3D"70832d19-8901-4b2f-8a52-9149fb1207af" class=3D"conflue=
+nceTd">
+<p local-id=3D"27cbaf9893f4">RCZ</p></td>
+</tr>
+<tr data-local-id=3D"d208bb60-7a01-4ef7-ab6f-79b0840d1743">
+<td data-local-id=3D"6fd9d3e8-a3c1-4ebc-a6ed-21177ca5d063" class=3D"conflue=
+nceTd">
+<p local-id=3D"f1e5663371be">Investigating upstream issue</p></td>
+<td data-local-id=3D"45cc70ee-cb5b-42ff-9710-6fa112604c38" class=3D"conflue=
+nceTd">
+<p local-id=3D"c5548df2ccf2">RZ (read-only)</p></td>
+</tr>
+<tr data-local-id=3D"3f5bf170-8cbd-48f8-b116-94fb0f097153">
+<td data-local-id=3D"b0fdfa72-f746-4934-a1b4-2fedc6bcc91f" class=3D"conflue=
+nceTd">
+<p local-id=3D"a793eb9db465">Testing transformation logic</p></td>
+<td data-local-id=3D"a5b6d320-07f2-4f4b-9e91-516f40065a5e" class=3D"conflue=
+nceTd">
+<p local-id=3D"cc2d15983d69">TZ (non-production only)</p></td>
+</tr>
+<tr data-local-id=3D"d24a9731-69ba-494a-9c51-da229ac80db4">
+<td data-local-id=3D"0517f912-8709-4a69-b490-167a37d12709" class=3D"conflue=
+nceTd">
+<p local-id=3D"222941282eb3">Building a production dashboard</p></td>
+<td data-local-id=3D"1b40d4cb-2746-4fa9-8459-4add9b45ec67" class=3D"conflue=
+nceTd">
+<p local-id=3D"8b8033cb36a0">CZ</p></td>
+</tr>
+<tr data-local-id=3D"5015a738-b3f2-4d3d-b050-f6cbc39fa00d">
+<td data-local-id=3D"e97b9d97-c951-4478-9706-f8f3338b4a30" class=3D"conflue=
+nceTd">
+<p local-id=3D"871d8dae9ec8">Publishing executive KPIs</p></td>
+<td data-local-id=3D"fc248f4c-496c-49d0-b8c2-350632e3b411" class=3D"conflue=
+nceTd">
+<p local-id=3D"16e8a57a4929">CZ</p></td>
+</tr>
+<tr data-local-id=3D"c02f6e5f-497b-4770-9c5b-307e5cc84fcb">
+<td data-local-id=3D"0eb756ee-b312-4ec7-88b6-5d7617e8e97b" class=3D"conflue=
+nceTd">
+<p local-id=3D"cf9e4c14e37d">Creating standardized metrics</p></td>
+<td data-local-id=3D"5d30ff03-90ca-40ca-ba9d-bf3615b2f1f5" class=3D"conflue=
+nceTd">
+<p local-id=3D"5d859fb0cc2d">CZ</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"97a060705c81">When in doubt =E2=86=92 <strong>Use Curated Zo=
+ne.</strong></p>
+<hr local-id=3D"28a862d2-0cca-4dae-9f48-129692dd721f">
+<h1 local-id=3D"712ffaa7038a" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-EnvironmentsCovered">Environments C=
+overed</h1>
+<p local-id=3D"f3ee4c9ef2b7">This policy applies to:</p>
+<ul local-id=3D"e16f2ddb-067a-4aeb-b8ee-d6e4dfc5c401">
+<li local-id=3D"80985cb7-34a0-4e00-9607-5e02aee19b7d">
+<p local-id=3D"ed6b9f330608">PROD</p></li>
+<li local-id=3D"a547cdb2-ea8f-45dc-9032-184b8de74e05">
+<p local-id=3D"2e2e9710dc9b">QA</p></li>
+<li local-id=3D"8a8f4f5b-c98b-4fd5-ab11-92ba793f6eac">
+<p local-id=3D"f0bea0a5d2b3">DEV</p></li>
+</ul>
+<p local-id=3D"bfa0e90f100f">It does not apply to sandbox or experimental e=
+nvironments designated for innovation.</p>
+<hr local-id=3D"30707297-7751-4092-8071-c40090da336e">
+<h1 local-id=3D"c6e0bcee232d" id=3D"SnowflakeZoneUsageGuide:ApprovedReporti=
+ngZonesandBestPracticesforBusinessUsers-KeyTakeaways">Key Takeaways</h1>
+<ul local-id=3D"842a113f-0102-4520-9af9-6400a2616330">
+<li local-id=3D"becfba9d-12c8-4dc9-ae96-ff3e83bd4082">
+<p local-id=3D"2d4bd2236d6c">Raw and Transform zones are pipeline layers =
+=E2=80=94 not reporting layers.</p></li>
+<li local-id=3D"f6d254c8-c128-400c-a600-416a60baa74c">
+<p local-id=3D"70f45e7b82a5">Raw Clean is for exploration =E2=80=94 not ent=
+erprise KPI reporting.</p></li>
+<li local-id=3D"0a80b371-ad27-42d2-a4fd-cdca2906cbc7">
+<p local-id=3D"d2de077d3dd4">Curated is the only fully supported production=
+ reporting zone.</p></li>
+<li local-id=3D"27a35c5d-f858-46d1-9ee4-d6b61dedd322">
+<p local-id=3D"21c9ddec42ff">All new dashboards must follow this standard.<=
+/p></li>
+</ul>
+<p local-id=3D"9c88c01af9af">If you are unsure whether your dataset is comp=
+liant, contact the Data Governance or Data Engineering team before publishi=
+ng.</p>
+<hr local-id=3D"524f9cce-ea00-4553-9928-0b5ac2431b33">
+<p local-id=3D"24cfb9482529"><strong>Build in RCZ if you must explore.</str=
+ong><br><strong>Publish from CZ when you go to production.</strong></p>
+    </div>
+</body>
+</html>
+------=_Part_44_75574416.1778697313791--

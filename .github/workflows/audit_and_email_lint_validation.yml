@@ -1,0 +1,51 @@
+name: audit_and_email_lint_validation
+on: pull_request
+
+jobs:
+  pythonFiles: # Job that list python files
+    runs-on: ubuntu-latest
+    outputs:
+      pyfiles: ${{ steps.set-py-files.outputs.pyfiles }} # generate output name python files by using inner step output
+    steps:
+      - name: Clone Repo
+        uses: actions/checkout@v4
+
+      - name: Get main branch
+        run: git fetch --no-tags --prune --depth=1 origin +refs/heads/${{ github.event.pull_request.base.ref }}:refs/remotes/origin/${{ github.event.pull_request.base.ref }}
+
+      - name: Set pythonFiles output variable
+        id: set-py-files # Give it an id to handle to get step outputs in the outputs key above
+        run: echo "pyfiles=$(git diff --name-only --diff-filter=ACMRT origin/${{ github.event.pull_request.base.ref }} HEAD -- '*.py' | uniq | jq -R -s -c 'split("\n")[:-1]' | jq -r '.[] | ("./" + .)' | jq -R -s -c 'split("\n")[:-1]')" >>$GITHUB_OUTPUT
+        # Define step output named pyfiles base on git diff command to find comma saperated relative paths of commited python files
+
+      - name: Print files to be scanned
+        run: echo ${{fromJSON(steps.set-py-files.outputs.pyfiles)}}
+  audit_and_email_lint:
+    runs-on: ubuntu-latest
+    needs: pythonFiles
+    if: ${{ needs.pythonFiles.outputs.pyfiles != '' }}
+    steps:
+      - name: Echo python files to scan
+        run: echo ${{ needs.pythonFiles.outputs.pyfiles }}
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check whether Audit is imported
+        run: |
+          echo '${{needs.pythonFiles.outputs.pyfiles}}' | jq -c -r '.[]' | while read file; do
+            count=$(less $file | grep import | grep -i Audit | wc --lines)
+            if [ $count -eq 0 ]; then
+              echo "Audit Module is not imported in $file"
+              exit 1
+            fi
+          done
+
+      - name: check whether email notification is implemented
+        run: |
+          echo '${{needs.pythonFiles.outputs.pyfiles}}' | jq -c -r '.[]' | while read file; do
+            check1=$(less $file | grep import | grep email_alert | wc --lines)
+            if [ $check1 -eq 0 ]; then
+              echo "Email Notification not implemented in $file"
+              exit 1
+            fi
+          done

@@ -1,0 +1,21 @@
+name: Stale PRs Clean Up
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 10 * * 1'  # Runs every Monday at 10:30AM UTC
+jobs:
+  clean-stale:
+    runs-on: windows-latest
+    steps:
+      - name: Clone Repo
+        uses: actions/checkout@v4
+ 
+      - name: Find stale pull requests
+        uses: actions/stale@v9
+        with:
+          operations-per-run: 250
+          stale-pr-message: 'This PR is stale because it has been open 28 days with no activity. Remove stale label or comment or this will be closed in 7 days.'
+          close-pr-message: 'This PR was closed because it has been stalled for 7 days with no activity.'
+          days-before-stale: 28 # Stale after 4 weeks
+          days-before-close: 7 # Keep PR open for another 7 days before being closed automatically
